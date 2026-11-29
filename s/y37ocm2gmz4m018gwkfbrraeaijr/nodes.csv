@@ -1,95 +1,86 @@
 ﻿name,source,type,server,port,country,country_code,isp,exit_ip,latency_ms,https_ms,speed_kbps,validity_type,issued_at,expires_at,validity_label,tested_at
-[US] CAP-01 static,CapVPN,hysteria2,74.208.55.79,8446,United States,US,IONOS SE,74.208.55.79,179,173,1401.8,static,,,static,2026-11-29 10:08:45
-[US] ZP-01 static,ZeroPing,vless,104.18.12.27,8443,United States,US,OVH SAS,40.160.143.124,240,183,1272.5,static,,,static,2026-11-29 10:08:45
-[US] FV-01 static,FastVPN-Astro,ss,108.181.88.2,443,United States,US,Psychz Networks,199.71.214.201,75,129,1242.4,static,,,static,2026-11-29 10:08:45
-[US] CAP-01 static #2,CapVPN,hysteria2,74.208.55.79,8444,United States,US,IONOS SE,74.208.55.79,195,177,1199.7,static,,,static,2026-11-29 10:08:45
-[US] ZP-01 static #2,ZeroPing,vless,104.18.54.132,8443,United States,US,OVH SAS,15.204.123.143,227,270,1197.0,static,,,static,2026-11-29 10:08:45
-[US] ZP-01 static #3,ZeroPing,vless,66.94.113.190,443,United States,US,Contabo Inc.,66.94.113.190,168,161,1137.3,static,,,static,2026-11-29 10:08:45
-[US] FV-01 static #2,FastVPN-Astro,ss,108.181.9.202,443,United States,US,Psychz Networks,108.181.0.177,17,163,1127.5,static,,,static,2026-11-29 10:08:45
-[US] CAP-01 static #3,CapVPN,hysteria2,74.208.55.79,8445,United States,US,IONOS SE,74.208.55.79,182,240,1113.1,static,,,static,2026-11-29 10:08:45
-[US] ZP-01 static #4,ZeroPing,vless,104.18.40.25,8443,United States,US,OVH SAS,40.160.86.44,309,192,970.9,static,,,static,2026-11-29 10:08:45
-[US] FV-01 static #3,FastVPN-Astro,ss,67.220.73.247,443,United States,US,GTHost,67.220.73.167,151,219,963.8,static,,,static,2026-11-29 10:08:45
-[US] FV-01 static #4,FastVPN-Astro,ss,108.181.133.138,443,United States,US,Psychz Networks,108.181.133.97,125,203,887.1,static,,,static,2026-11-29 10:08:45
-[US] FV-01 static #5,FastVPN-Astro,ss,38.99.82.34,443,United States,US,GTHost,38.99.82.140,169,224,858.1,static,,,static,2026-11-29 10:08:45
-[US] ZP-01 static #5,ZeroPing,vless,104.19.200.15,8443,United States,US,OVH SAS,40.160.87.12,276,207,779.0,static,,,static,2026-11-29 10:08:45
-[US] ZP-01 static #6,ZeroPing,vless,104.18.54.132,8443,United States,US,OVH SAS,40.160.86.46,289,252,727.2,static,,,static,2026-11-29 10:08:45
-[US] CAP-01 static #4,CapVPN,hysteria2,74.208.55.79,8447,United States,US,IONOS SE,74.208.55.79,180,178,713.3,static,,,static,2026-11-29 10:08:45
-[US] ZP-01 static #7,ZeroPing,vless,104.25.30.55,8443,United States,US,OVH SAS,40.160.96.144,293,255,711.4,static,,,static,2026-11-29 10:08:45
-[CA] CAP-01 static,CapVPN,hysteria2,66.70.179.198,8447,Canada,CA,OVH SAS,66.70.179.198,255,223,691.7,static,,,static,2026-11-29 10:08:45
-[CA] CAP-01 static #2,CapVPN,hysteria2,66.70.179.198,8444,Canada,CA,OVH SAS,66.70.179.198,262,211,664.5,static,,,static,2026-11-29 10:08:45
-[CA] CAP-01 static #3,CapVPN,vless,66.70.179.198,2053,Canada,CA,OVH SAS,66.70.179.198,284,336,655.4,static,,,static,2026-11-29 10:08:45
-[US] TD-01 static,TunnelDOOM,vless,tvuno.oxigeno.site,8880,United States,US,UpCloud USA Inc,194.113.75.1,315,397,558.9,static,,,static,2026-11-29 10:08:45
-[GB] FV-01 static,FastVPN-Astro,ss,66.163.117.245,443,United Kingdom,GB,GTHost,66.163.117.141,261,420,551.3,static,,,static,2026-11-29 10:08:45
-[DE] CAP-01 static,CapVPN,hysteria2,89.163.239.238,8446,Germany,DE,WIIT AG,89.163.239.238,461,355,539.9,static,,,static,2026-11-29 10:08:45
-[NL] CAP-01 static,CapVPN,hysteria2,51.15.16.68,8445,The Netherlands,NL,SCALEWAY,51.15.16.68,608,342,529.0,static,,,static,2026-11-29 10:08:45
-[GB] CAP-01 static,CapVPN,hysteria2,51.89.194.151,8446,United Kingdom,GB,OVH SAS,51.89.194.151,451,337,520.6,static,,,static,2026-11-29 10:08:45
-[FI] CAP-01 static,CapVPN,hysteria2,95.216.27.15,8446,Finland,FI,Hetzner Online GmbH,95.216.27.15,531,393,521.2,static,,,static,2026-11-29 10:08:45
-[NL] CAP-01 static #2,CapVPN,hysteria2,51.15.16.68,8446,The Netherlands,NL,SCALEWAY,51.15.16.68,498,326,516.5,static,,,static,2026-11-29 10:08:45
-[FI] CAP-01 static #2,CapVPN,hysteria2,95.216.27.15,8445,Finland,FI,Hetzner Online GmbH,95.216.27.15,528,357,516.0,static,,,static,2026-11-29 10:08:45
-[ES] CAP-01 static,CapVPN,hysteria2,212.227.235.66,8447,Spain,ES,IONOS SE,212.227.235.66,650,383,514.5,static,,,static,2026-11-29 10:08:45
-[CA] FV-01 static,FastVPN-Astro,ss,134.195.198.163,443,Canada,CA,GLOBALTELEHOST Corp.,134.195.198.212,212,275,489.5,static,,,static,2026-11-29 10:08:45
-[NL] CAP-01 static #3,CapVPN,hysteria2,51.15.16.68,8444,The Netherlands,NL,SCALEWAY,51.15.16.68,448,436,496.5,static,,,static,2026-11-29 10:08:45
-[DE] CAP-01 static #2,CapVPN,hysteria2,89.163.239.238,8444,Germany,DE,WIIT AG,89.163.239.238,483,453,495.1,static,,,static,2026-11-29 10:08:45
-[FR] CAP-01 static,CapVPN,hysteria2,51.77.217.70,8446,France,FR,OVH SAS,51.77.217.70,486,378,488.2,static,,,static,2026-11-29 10:08:45
-[NL] FV-01 static,FastVPN-Astro,ss,108.181.124.226,443,The Netherlands,NL,Psychz Networks,108.181.59.57,297,532,474.9,static,,,static,2026-11-29 10:08:45
-[FI] CAP-01 static #3,CapVPN,hysteria2,95.216.27.15,8444,Finland,FI,Hetzner Online GmbH,95.216.27.15,521,371,471.9,static,,,static,2026-11-29 10:08:45
-[GB] CAP-01 static #2,CapVPN,hysteria2,51.89.194.151,8444,United Kingdom,GB,OVH SAS,51.89.194.151,458,431,463.6,static,,,static,2026-11-29 10:08:45
-[FR] FV-01 static,FastVPN-Astro,ss,23.162.152.245,443,France,FR,GTHost,23.162.152.32,514,428,462.3,static,,,static,2026-11-29 10:08:45
-[GB] CAP-01 static #3,CapVPN,hysteria2,51.89.194.151,8445,United Kingdom,GB,OVH SAS,51.89.194.151,608,436,459.5,static,,,static,2026-11-29 10:08:45
-[FR] CAP-01 static #2,CapVPN,hysteria2,51.77.217.70,8445,France,FR,OVH SAS,51.77.217.70,478,421,453.5,static,,,static,2026-11-29 10:08:45
-[FR] ZP-01 static,ZeroPing,vless,104.18.20.94,8443,France,FR,OVH SAS,178.33.95.20,530,408,453.9,static,,,static,2026-11-29 10:08:45
-[CA] CAP-01 static #4,CapVPN,hysteria2,66.70.179.198,8446,Canada,CA,OVH SAS,66.70.179.198,250,214,435.8,static,,,static,2026-11-29 10:08:45
-[FR] CAP-01 static #3,CapVPN,hysteria2,51.77.217.70,8444,France,FR,OVH SAS,51.77.217.70,629,473,446.6,static,,,static,2026-11-29 10:08:45
-[DE] FV-01 static,FastVPN-Astro,ss,136.176.66.193,443,Germany,DE,GTHost,136.176.66.100,319,437,431.5,static,,,static,2026-11-29 10:08:45
-[FR] ZP-01 static #2,ZeroPing,vless,104.19.194.94,8443,France,FR,OVH SAS,178.33.95.21,543,383,433.3,static,,,static,2026-11-29 10:08:45
-[FR] ZP-01 static #3,ZeroPing,vless,104.18.12.225,8443,France,FR,OVH SAS,178.33.95.18,677,497,425.2,static,,,static,2026-11-29 10:08:45
-[CY] ZP-01 static,ZeroPing,vless,104.18.20.94,8443,Cyprus,CY,Hostman LTD,195.133.93.6,584,480,420.1,static,,,static,2026-11-29 10:08:45
-[GB] CAP-01 static #4,CapVPN,hysteria2,46.250.250.149,8444,United Kingdom,GB,Contabo Asia Private Limited,46.250.250.149,497,631,416.4,static,,,static,2026-11-29 10:08:45
-[PL] CAP-01 static,CapVPN,hysteria2,54.37.136.194,8444,Poland,PL,OVH SAS,54.37.136.194,603,511,401.4,static,,,static,2026-11-29 10:08:45
-[DE] CAP-01 static #3,CapVPN,hysteria2,89.163.239.238,8447,Germany,DE,WIIT AG,89.163.239.238,481,358,392.7,static,,,static,2026-11-29 10:08:45
-[CH] CAP-01 static,CapVPN,vless,208.69.78.217,2053,Switzerland,CH,GTHost,208.69.78.217,750,613,400.2,static,,,static,2026-11-29 10:08:45
-[NL] CAP-01 static #4,CapVPN,vless,51.15.16.68,2053,The Netherlands,NL,SCALEWAY,51.15.16.68,452,584,391.6,static,,,static,2026-11-29 10:08:45
-[ES] FV-01 static,FastVPN-Astro,ss,108.181.121.178,443,Spain,ES,Psychz Networks,108.181.70.65,410,521,384.9,static,,,static,2026-11-29 10:08:45
-[FI] CAP-01 static #4,CapVPN,vless,95.216.27.15,2053,Finland,FI,Hetzner Online GmbH,95.216.27.15,527,619,385.2,static,,,static,2026-11-29 10:08:45
-[ES] CAP-01 static #2,CapVPN,vless,212.227.235.66,2053,Spain,ES,IONOS SE,212.227.235.66,677,650,389.2,static,,,static,2026-11-29 10:08:45
-[GB] CAP-01 static #5,CapVPN,hysteria2,51.89.194.151,8447,United Kingdom,GB,OVH SAS,51.89.194.151,466,683,379.6,static,,,static,2026-11-29 10:08:45
-[FR] ZP-01 static #4,ZeroPing,vless,104.18.15.62,8443,France,FR,OVH SAS,91.134.137.4,842,404,385.2,static,,,static,2026-11-29 10:08:45
-[FR] ZP-01 static #5,ZeroPing,vless,104.18.12.27,8443,France,FR,Contabo GmbH,185.202.239.46,569,405,378.3,static,,,static,2026-11-29 10:08:45
-[ES] CAP-01 static #3,CapVPN,hysteria2,212.227.235.66,8444,Spain,ES,IONOS SE,212.227.235.66,509,729,378.0,static,,,static,2026-11-29 10:08:45
-[IT] CAP-01 static,CapVPN,hysteria2,57.131.38.163,8444,Italy,IT,OVH SAS,57.131.38.163,529,457,373.4,static,,,static,2026-11-29 10:08:45
-[CH] FV-01 static,FastVPN-Astro,ss,208.69.78.133,443,Switzerland,CH,GTHost,208.69.78.249,601,451,375.0,static,,,static,2026-11-29 10:08:45
-[CH] CAP-01 static #2,CapVPN,hysteria2,208.69.78.217,8444,Switzerland,CH,GTHost,208.69.78.217,740,550,379.1,static,,,static,2026-11-29 10:08:45
-[FR] CAP-01 static #4,CapVPN,vless,51.77.217.70,2053,France,FR,OVH SAS,51.77.217.70,482,631,370.3,static,,,static,2026-11-29 10:08:45
-[FR] CAP-01 static #5,CapVPN,hysteria2,51.77.217.70,8447,France,FR,OVH SAS,51.77.217.70,481,728,366.6,static,,,static,2026-11-29 10:08:45
-[FI] CAP-01 static #5,CapVPN,hysteria2,95.216.27.15,8447,Finland,FI,Hetzner Online GmbH,95.216.27.15,526,692,365.9,static,,,static,2026-11-29 10:08:45
-[DE] CAP-01 static #4,CapVPN,hysteria2,89.163.239.238,8445,Germany,DE,WIIT AG,89.163.239.238,453,666,363.6,static,,,static,2026-11-29 10:08:45
-[NL] CAP-01 static #5,CapVPN,hysteria2,51.15.16.68,8447,The Netherlands,NL,SCALEWAY,51.15.16.68,418,471,359.3,static,,,static,2026-11-29 10:08:45
-[GB] CAP-01 static #6,CapVPN,vless,51.89.194.151,2053,United Kingdom,GB,OVH SAS,51.89.194.151,597,616,332.5,static,,,static,2026-11-29 10:08:45
-[IT] CAP-01 static #2,CapVPN,vless,57.131.38.163,2053,Italy,IT,OVH SAS,57.131.38.163,553,717,327.1,static,,,static,2026-11-29 10:08:45
-[IN] CAP-01 static,CapVPN,hysteria2,194.61.31.126,8447,India,IN,Contabo Asia Private Limited,194.61.31.126,895,588,303.6,static,,,static,2026-11-29 10:08:45
-[IN] CAP-01 static #2,CapVPN,hysteria2,194.61.31.126,8444,India,IN,Contabo Asia Private Limited,194.61.31.126,864,687,297.7,static,,,static,2026-11-29 10:08:45
-[GB] CAP-01 static #7,CapVPN,vless,46.250.240.80,2053,United Kingdom,GB,Contabo Asia Private Limited,46.250.240.80,1898,725,350.0,static,,,static,2026-11-29 10:08:45
-[PL] CAP-01 static #2,CapVPN,vless,54.37.136.194,2053,Poland,PL,OVH SAS,54.37.136.194,618,748,315.1,static,,,static,2026-11-29 10:08:45
-[IN] CAP-01 static #3,CapVPN,hysteria2,194.61.31.126,8445,India,IN,Contabo Asia Private Limited,194.61.31.126,921,675,277.8,static,,,static,2026-11-29 10:08:45
-[KR] CAP-01 static,CapVPN,hysteria2,151.245.106.49,8444,South Korea,KR,HostHatch,151.245.106.49,1321,983,284.2,static,,,static,2026-11-29 10:08:45
-[IT] FV-01 static,FastVPN-Astro,ss,italy.astroapps.io,443,Italy,IT,M247 Europe SRL,38.180.224.7,835,971,277.0,static,,,static,2026-11-29 10:08:45
-[ES] CAP-01 static #4,CapVPN,hysteria2,212.227.235.66,8445,Spain,ES,IONOS SE,212.227.235.66,662,644,263.7,static,,,static,2026-11-29 10:08:45
-[HK] FV-01 static,FastVPN-Astro,ss,hongkong.astroapps.io,443,Hong Kong,HK,M247 Europe SRL,38.180.189.219,1717,1103,259.7,static,,,static,2026-11-29 10:08:45
-[FR] ZP-01 static #6,ZeroPing,vless,104.18.7.148,8443,France,FR,Contabo GmbH,185.196.20.216,591,413,237.0,static,,,static,2026-11-29 10:08:45
-[IN] CAP-01 static #4,CapVPN,vless,194.61.31.126,2053,India,IN,Contabo Asia Private Limited,194.61.31.126,917,1060,221.5,static,,,static,2026-11-29 10:08:45
-[GB] CAP-01 static #8,CapVPN,hysteria2,46.250.240.80,8445,United Kingdom,GB,Contabo Asia Private Limited,46.250.240.80,1278,925,234.3,static,,,static,2026-11-29 10:08:45
-[DK] FV-01 static,FastVPN-Astro,ss,denmark.astroapps.io,443,Denmark,DK,M247 Europe SRL,38.180.214.188,1502,891,231.0,static,,,static,2026-11-29 10:08:45
-[GB] CAP-01 static #9,CapVPN,hysteria2,46.250.240.80,8447,United Kingdom,GB,Contabo Asia Private Limited,46.250.240.80,681,1328,179.6,static,,,static,2026-11-29 10:08:45
-[ES] FV-01 static #2,FastVPN-Astro,ss,108.181.121.170,443,Spain,ES,Psychz Networks,108.181.70.23,420,529,147.4,static,,,static,2026-11-29 10:08:45
-[GB] CAP-01 static #10,CapVPN,hysteria2,46.250.240.80,8446,United Kingdom,GB,Contabo Asia Private Limited,46.250.240.80,673,989,157.3,static,,,static,2026-11-29 10:08:45
-[IN] FV-01 static,FastVPN-Astro,ss,india.astroapps.io,443,India,IN,HOSTINGER IN,82.25.109.43,1143,1282,129.7,static,,,static,2026-11-29 10:08:45
-[GB] CAP-01 static #11,CapVPN,hysteria2,46.250.240.80,8444,United Kingdom,GB,Contabo Asia Private Limited,46.250.240.80,2465,1132,188.3,static,,,static,2026-11-29 10:08:45
-[ES] CAP-01 static #5,CapVPN,hysteria2,212.227.235.66,8446,Spain,ES,IONOS SE,212.227.235.66,666,464,125.0,static,,,static,2026-11-29 10:08:45
-[FR] ZP-01 static #7,ZeroPing,vless,104.18.12.225,8443,France,FR,Contabo GmbH,45.88.223.101,3174,1065,176.9,static,,,static,2026-11-29 10:08:45
-[KR] CAP-01 static #2,CapVPN,vless,151.245.106.49,2053,South Korea,KR,HostHatch,151.245.106.49,2666,3831,145.9,static,,,static,2026-11-29 10:08:45
-[NL] FV-01 static #2,FastVPN-Astro,ss,108.181.122.170,443,The Netherlands,NL,Psychz Networks,108.181.58.239,290,431,72.3,static,,,static,2026-11-29 10:08:45
-[GB] CAP-01 static #12,CapVPN,vless,46.250.250.149,2053,United Kingdom,GB,Contabo Asia Private Limited,46.250.250.149,760,660,71.5,static,,,static,2026-11-29 10:08:45
-[AU] FV-01 static,FastVPN-Astro,ss,australia.astroapps.io,443,Australia,AU,CLOUD-NETWORK,176.97.69.174,907,1199,77.7,static,,,static,2026-11-29 10:08:45
-[JP] FV-01 static,FastVPN-Astro,ss,japan.astroapps.io,443,Japan,JP,CLOUD-NETWORK,176.97.71.116,1015,1043,40.8,static,,,static,2026-11-29 10:08:45
-[CA] CAP-01 static #5,CapVPN,hysteria2,66.70.179.198,8445,Canada,CA,OVH SAS,66.70.179.198,267,242,32.7,static,,,static,2026-11-29 10:08:45
-[FI] FV-01 static,FastVPN-Astro,ss,finland.astroapps.io,443,Finland,FI,Scalaxy B.V.,148.222.186.134,974,1014,44.6,static,,,static,2026-11-29 10:08:45
+[US] FV-01 static,FastVPN-Astro,ss,108.181.88.2,443,United States,US,Psychz Networks,199.71.214.201,74,126,1351.3,static,,,static,2026-11-29 11:10:49
+[US] CAP-01 static,CapVPN,hysteria2,74.208.55.79,8446,United States,US,IONOS SE,74.208.55.79,179,187,1337.5,static,,,static,2026-11-29 11:10:49
+[US] CAP-01 static #2,CapVPN,hysteria2,74.208.55.79,8444,United States,US,IONOS SE,74.208.55.79,183,306,1239.5,static,,,static,2026-11-29 11:10:49
+[US] ZP-01 static,ZeroPing,vless,104.18.12.27,8443,United States,US,OVH SAS,40.160.143.124,285,178,1162.5,static,,,static,2026-11-29 11:10:49
+[US] ZP-01 static #2,ZeroPing,vless,104.18.54.132,8443,United States,US,OVH SAS,15.204.123.143,251,175,1117.9,static,,,static,2026-11-29 11:10:49
+[US] CAP-01 static #3,CapVPN,hysteria2,74.208.55.79,8445,United States,US,IONOS SE,74.208.55.79,180,199,958.5,static,,,static,2026-11-29 11:10:49
+[US] ZP-01 static #3,ZeroPing,vless,104.25.30.55,8443,United States,US,OVH SAS,40.160.96.144,302,209,951.5,static,,,static,2026-11-29 11:10:49
+[US] FV-01 static #2,FastVPN-Astro,ss,108.181.133.138,443,United States,US,Psychz Networks,108.181.133.97,126,243,915.0,static,,,static,2026-11-29 11:10:49
+[CA] CAP-01 static,CapVPN,hysteria2,66.70.179.198,8446,Canada,CA,OVH SAS,66.70.179.198,247,225,881.2,static,,,static,2026-11-29 11:10:49
+[CA] CAP-01 static #2,CapVPN,hysteria2,66.70.179.198,8444,Canada,CA,OVH SAS,66.70.179.198,253,274,868.0,static,,,static,2026-11-29 11:10:49
+[US] ZP-01 static #4,ZeroPing,vless,104.19.200.15,8443,United States,US,OVH SAS,40.160.87.12,301,223,866.6,static,,,static,2026-11-29 11:10:49
+[CA] CAP-01 static #3,CapVPN,hysteria2,66.70.179.198,8447,Canada,CA,OVH SAS,66.70.179.198,260,232,853.9,static,,,static,2026-11-29 11:10:49
+[US] CAP-01 static #4,CapVPN,hysteria2,74.208.55.79,8447,United States,US,IONOS SE,74.208.55.79,188,180,830.9,static,,,static,2026-11-29 11:10:49
+[US] FV-01 static #3,FastVPN-Astro,ss,38.99.82.34,443,United States,US,GTHost,38.99.82.140,180,227,776.7,static,,,static,2026-11-29 11:10:49
+[US] ZP-01 static #5,ZeroPing,vless,66.94.113.190,443,United States,US,Contabo Inc.,66.94.113.190,156,707,664.5,static,,,static,2026-11-29 11:10:49
+[CA] CAP-01 static #4,CapVPN,hysteria2,66.70.179.198,8445,Canada,CA,OVH SAS,66.70.179.198,260,220,640.2,static,,,static,2026-11-29 11:10:49
+[US] FV-01 static #4,FastVPN-Astro,ss,67.220.73.247,443,United States,US,GTHost,67.220.73.167,165,201,621.2,static,,,static,2026-11-29 11:10:49
+[CA] CAP-01 static #5,CapVPN,vless,66.70.179.198,2053,Canada,CA,OVH SAS,66.70.179.198,3699,381,697.2,static,,,static,2026-11-29 11:10:49
+[NL] CAP-01 static,CapVPN,hysteria2,51.15.16.68,8446,The Netherlands,NL,SCALEWAY,51.15.16.68,608,378,530.1,static,,,static,2026-11-29 11:10:49
+[NL] FV-01 static,FastVPN-Astro,ss,108.181.124.226,443,The Netherlands,NL,Psychz Networks,108.181.59.57,302,666,519.6,static,,,static,2026-11-29 11:10:49
+[FI] CAP-01 static,CapVPN,hysteria2,95.216.27.15,8445,Finland,FI,Hetzner Online GmbH,95.216.27.15,526,366,512.0,static,,,static,2026-11-29 11:10:49
+[FR] CAP-01 static,CapVPN,hysteria2,51.77.217.70,8446,France,FR,OVH SAS,51.77.217.70,463,375,509.0,static,,,static,2026-11-29 11:10:49
+[ES] CAP-01 static,CapVPN,hysteria2,212.227.235.66,8446,Spain,ES,IONOS SE,212.227.235.66,650,385,512.0,static,,,static,2026-11-29 11:10:49
+[FI] CAP-01 static #2,CapVPN,hysteria2,95.216.27.15,8446,Finland,FI,Hetzner Online GmbH,95.216.27.15,545,793,510.0,static,,,static,2026-11-29 11:10:49
+[FI] CAP-01 static #3,CapVPN,hysteria2,95.216.27.15,8444,Finland,FI,Hetzner Online GmbH,95.216.27.15,503,379,504.1,static,,,static,2026-11-29 11:10:49
+[GB] CAP-01 static,CapVPN,hysteria2,51.89.194.151,8444,United Kingdom,GB,OVH SAS,51.89.194.151,466,384,500.8,static,,,static,2026-11-29 11:10:49
+[DE] CAP-01 static,CapVPN,hysteria2,89.163.239.238,8444,Germany,DE,WIIT AG,89.163.239.238,454,344,496.0,static,,,static,2026-11-29 11:10:49
+[NL] CAP-01 static #2,CapVPN,hysteria2,51.15.16.68,8445,The Netherlands,NL,SCALEWAY,51.15.16.68,586,340,498.8,static,,,static,2026-11-29 11:10:49
+[DE] CAP-01 static #2,CapVPN,hysteria2,89.163.239.238,8446,Germany,DE,WIIT AG,89.163.239.238,456,360,492.8,static,,,static,2026-11-29 11:10:49
+[IT] CAP-01 static,CapVPN,hysteria2,57.131.38.163,8444,Italy,IT,OVH SAS,57.131.38.163,517,403,493.2,static,,,static,2026-11-29 11:10:49
+[FR] CAP-01 static #2,CapVPN,hysteria2,51.77.217.70,8445,France,FR,OVH SAS,51.77.217.70,471,423,490.9,static,,,static,2026-11-29 11:10:49
+[DE] CAP-01 static #3,CapVPN,hysteria2,89.163.239.238,8447,Germany,DE,WIIT AG,89.163.239.238,465,354,488.2,static,,,static,2026-11-29 11:10:49
+[FR] CAP-01 static #3,CapVPN,hysteria2,51.77.217.70,8444,France,FR,OVH SAS,51.77.217.70,487,384,488.2,static,,,static,2026-11-29 11:10:49
+[GB] FV-01 static,FastVPN-Astro,ss,66.163.117.245,443,United Kingdom,GB,GTHost,66.163.117.141,259,405,476.2,static,,,static,2026-11-29 11:10:49
+[FR] FV-01 static,FastVPN-Astro,ss,23.162.152.245,443,France,FR,GTHost,23.162.152.32,430,568,476.6,static,,,static,2026-11-29 11:10:49
+[FR] ZP-01 static,ZeroPing,vless,104.19.194.94,8443,France,FR,OVH SAS,178.33.95.21,511,391,474.0,static,,,static,2026-11-29 11:10:49
+[CA] FV-01 static,FastVPN-Astro,ss,134.195.198.163,443,Canada,CA,GLOBALTELEHOST Corp.,134.195.198.212,188,275,451.6,static,,,static,2026-11-29 11:10:49
+[NL] CAP-01 static #3,CapVPN,hysteria2,51.15.16.68,8444,The Netherlands,NL,SCALEWAY,51.15.16.68,581,334,459.1,static,,,static,2026-11-29 11:10:49
+[FR] ZP-01 static #2,ZeroPing,vless,104.18.12.225,8443,France,FR,OVH SAS,178.33.95.18,541,382,456.3,static,,,static,2026-11-29 11:10:49
+[ES] CAP-01 static #2,CapVPN,hysteria2,212.227.235.66,8445,Spain,ES,IONOS SE,212.227.235.66,662,385,456.7,static,,,static,2026-11-29 11:10:49
+[FR] ZP-01 static #3,ZeroPing,vless,104.18.15.62,8443,France,FR,OVH SAS,91.134.137.4,842,390,452.4,static,,,static,2026-11-29 11:10:49
+[GB] CAP-01 static #2,CapVPN,hysteria2,51.89.194.151,8445,United Kingdom,GB,OVH SAS,51.89.194.151,605,366,440.2,static,,,static,2026-11-29 11:10:49
+[FR] ZP-01 static #4,ZeroPing,vless,104.18.12.27,8443,France,FR,Contabo GmbH,185.202.239.46,574,414,431.2,static,,,static,2026-11-29 11:10:49
+[ES] CAP-01 static #3,CapVPN,hysteria2,212.227.235.66,8447,Spain,ES,IONOS SE,212.227.235.66,504,388,428.0,static,,,static,2026-11-29 11:10:49
+[PL] CAP-01 static,CapVPN,hysteria2,54.37.136.194,8444,Poland,PL,OVH SAS,54.37.136.194,763,439,434.0,static,,,static,2026-11-29 11:10:49
+[NL] CAP-01 static #4,CapVPN,vless,51.15.16.68,2053,The Netherlands,NL,SCALEWAY,51.15.16.68,623,782,412.5,static,,,static,2026-11-29 11:10:49
+[GB] CAP-01 static #3,CapVPN,hysteria2,46.250.240.80,8445,United Kingdom,GB,Contabo Asia Private Limited,46.250.240.80,508,468,399.9,static,,,static,2026-11-29 11:10:49
+[GB] CAP-01 static #4,CapVPN,vless,46.250.250.149,2053,United Kingdom,GB,Contabo Asia Private Limited,46.250.250.149,1368,4417,452.0,static,,,static,2026-11-29 11:10:49
+[CH] CAP-01 static,CapVPN,vless,208.69.78.217,2053,Switzerland,CH,GTHost,208.69.78.217,714,607,384.7,static,,,static,2026-11-29 11:10:49
+[FI] CAP-01 static #4,CapVPN,vless,95.216.27.15,2053,Finland,FI,Hetzner Online GmbH,95.216.27.15,530,625,380.2,static,,,static,2026-11-29 11:10:49
+[ES] CAP-01 static #4,CapVPN,hysteria2,212.227.235.66,8444,Spain,ES,IONOS SE,212.227.235.66,680,563,380.7,static,,,static,2026-11-29 11:10:49
+[FR] CAP-01 static #4,CapVPN,vless,51.77.217.70,2053,France,FR,OVH SAS,51.77.217.70,487,641,374.0,static,,,static,2026-11-29 11:10:49
+[GB] CAP-01 static #5,CapVPN,vless,51.89.194.151,2053,United Kingdom,GB,OVH SAS,51.89.194.151,472,626,369.2,static,,,static,2026-11-29 11:10:49
+[US] FV-01 static #5,FastVPN-Astro,ss,108.181.9.202,443,United States,US,Psychz Networks,108.181.0.177,36,111,351.4,static,,,static,2026-11-29 11:10:49
+[ES] FV-01 static,FastVPN-Astro,ss,108.181.121.178,443,Spain,ES,Psychz Networks,108.181.70.65,383,513,362.3,static,,,static,2026-11-29 11:10:49
+[CH] CAP-01 static #2,CapVPN,hysteria2,208.69.78.217,8444,Switzerland,CH,GTHost,208.69.78.217,680,502,364.1,static,,,static,2026-11-29 11:10:49
+[NL] CAP-01 static #5,CapVPN,hysteria2,51.15.16.68,8447,The Netherlands,NL,SCALEWAY,51.15.16.68,599,539,356.7,static,,,static,2026-11-29 11:10:49
+[IT] CAP-01 static #2,CapVPN,vless,57.131.38.163,2053,Italy,IT,OVH SAS,57.131.38.163,525,672,355.7,static,,,static,2026-11-29 11:10:49
+[FI] CAP-01 static #5,CapVPN,hysteria2,95.216.27.15,8447,Finland,FI,Hetzner Online GmbH,95.216.27.15,510,612,350.7,static,,,static,2026-11-29 11:10:49
+[FR] CAP-01 static #5,CapVPN,hysteria2,51.77.217.70,8447,France,FR,OVH SAS,51.77.217.70,478,620,349.8,static,,,static,2026-11-29 11:10:49
+[DE] CAP-01 static #4,CapVPN,hysteria2,89.163.239.238,8445,Germany,DE,WIIT AG,89.163.239.238,467,594,342.0,static,,,static,2026-11-29 11:10:49
+[GB] CAP-01 static #6,CapVPN,hysteria2,51.89.194.151,8446,United Kingdom,GB,OVH SAS,51.89.194.151,449,350,337.8,static,,,static,2026-11-29 11:10:49
+[CH] FV-01 static,FastVPN-Astro,ss,208.69.78.133,443,Switzerland,CH,GTHost,208.69.78.249,504,455,324.6,static,,,static,2026-11-29 11:10:49
+[GB] CAP-01 static #7,CapVPN,hysteria2,51.89.194.151,8447,United Kingdom,GB,OVH SAS,51.89.194.151,454,540,317.6,static,,,static,2026-11-29 11:10:49
+[PL] CAP-01 static #2,CapVPN,vless,54.37.136.194,2053,Poland,PL,OVH SAS,54.37.136.194,615,777,321.5,static,,,static,2026-11-29 11:10:49
+[ES] FV-01 static #2,FastVPN-Astro,ss,108.181.121.170,443,Spain,ES,Psychz Networks,108.181.70.23,390,678,313.2,static,,,static,2026-11-29 11:10:49
+[IN] CAP-01 static,CapVPN,hysteria2,194.61.31.126,8444,India,IN,Contabo Asia Private Limited,194.61.31.126,991,727,290.5,static,,,static,2026-11-29 11:10:49
+[IN] CAP-01 static #2,CapVPN,hysteria2,194.61.31.126,8445,India,IN,Contabo Asia Private Limited,194.61.31.126,898,740,285.9,static,,,static,2026-11-29 11:10:49
+[IN] CAP-01 static #3,CapVPN,hysteria2,194.61.31.126,8447,India,IN,Contabo Asia Private Limited,194.61.31.126,924,614,278.1,static,,,static,2026-11-29 11:10:49
+[ES] CAP-01 static #5,CapVPN,vless,212.227.235.66,2053,Spain,ES,IONOS SE,212.227.235.66,680,638,292.1,static,,,static,2026-11-29 11:10:49
+[BE] FV-01 static,FastVPN-Astro,ss,belgium.astroapps.io,443,Belgium,BE,M247 Europe SRL,38.244.131.89,971,1003,295.9,static,,,static,2026-11-29 11:10:49
+[IT] FV-01 static,FastVPN-Astro,ss,italy.astroapps.io,443,Italy,IT,M247 Europe SRL,38.180.224.7,1007,1158,280.4,static,,,static,2026-11-29 11:10:49
+[NL] FV-01 static #2,FastVPN-Astro,ss,108.181.122.170,443,The Netherlands,NL,Psychz Networks,108.181.58.239,625,421,239.8,static,,,static,2026-11-29 11:10:49
+[IN] CAP-01 static #4,CapVPN,vless,194.61.31.126,2053,India,IN,Contabo Asia Private Limited,194.61.31.126,912,1056,203.5,static,,,static,2026-11-29 11:10:49
+[BG] FV-01 static,FastVPN-Astro,ss,bulgaria.astroapps.io,443,Bulgaria,BG,M247 Europe SRL,38.180.2.24,1200,1200,233.3,static,,,static,2026-11-29 11:10:49
+[IN] FV-01 static,FastVPN-Astro,ss,india.astroapps.io,443,India,IN,HOSTINGER IN,82.25.109.43,1274,1413,160.3,static,,,static,2026-11-29 11:10:49
+[GB] CAP-01 static #8,CapVPN,hysteria2,46.250.240.80,8447,United Kingdom,GB,Contabo Asia Private Limited,46.250.240.80,2432,881,213.0,static,,,static,2026-11-29 11:10:49
+[GB] CAP-01 static #9,CapVPN,hysteria2,46.250.240.80,8444,United Kingdom,GB,Contabo Asia Private Limited,46.250.240.80,1614,1462,185.0,static,,,static,2026-11-29 11:10:49
+[DE] FV-01 static,FastVPN-Astro,ss,136.176.66.193,443,Germany,DE,GTHost,136.176.66.100,405,447,138.5,static,,,static,2026-11-29 11:10:49
+[KR] CAP-01 static,CapVPN,hysteria2,151.245.106.49,8444,South Korea,KR,HostHatch,151.245.106.49,1332,835,126.8,static,,,static,2026-11-29 11:10:49
+[GB] CAP-01 static #10,CapVPN,vless,46.250.240.80,2053,United Kingdom,GB,Contabo Asia Private Limited,46.250.240.80,795,754,113.2,static,,,static,2026-11-29 11:10:49
+[GB] CAP-01 static #11,CapVPN,hysteria2,46.250.240.80,8446,United Kingdom,GB,Contabo Asia Private Limited,46.250.240.80,2670,1116,115.3,static,,,static,2026-11-29 11:10:49
+[GB] CAP-01 static #12,CapVPN,hysteria2,46.250.250.149,8444,United Kingdom,GB,Contabo Asia Private Limited,46.250.250.149,5355,812,169.8,static,,,static,2026-11-29 11:10:49
+[AU] FV-01 static,FastVPN-Astro,ss,australia.astroapps.io,443,Australia,AU,CLOUD-NETWORK,176.97.69.174,877,1166,51.4,static,,,static,2026-11-29 11:10:49
+[KR] CAP-01 static #2,CapVPN,vless,151.245.106.49,2053,South Korea,KR,HostHatch,151.245.106.49,4115,3873,71.4,static,,,static,2026-11-29 11:10:49
