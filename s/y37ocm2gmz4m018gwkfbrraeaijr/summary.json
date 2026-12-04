@@ -1,21 +1,23 @@
 {
-  "generated_at": "2026-12-05 04:27:40 CST",
+  "generated_at": "2026-12-05 05:09:37 CST",
   "candidates": 64,
-  "final": 74,
-  "filtered": {},
+  "final": 73,
+  "filtered": {
+    "dead_or_https": 1
+  },
   "by_source": {
-    "CapVPN": 50,
-    "FastVPN-Astro": 14
+    "FastVPN-Astro": 13,
+    "CapVPN": 50
   },
   "by_country": {
     "US": 9,
     "CA": 5,
-    "DE": 5,
-    "IT": 1,
     "GB": 12,
-    "NL": 6,
-    "ES": 7,
+    "ES": 6,
+    "IT": 1,
+    "DE": 5,
     "FI": 4,
+    "NL": 6,
     "FR": 5,
     "PL": 1,
     "KR": 2,
@@ -23,25 +25,25 @@
     "IN": 4
   },
   "by_type": {
+    "ss": 13,
     "hysteria2": 44,
-    "ss": 14,
     "vless": 6
   },
   "expiring": 0,
-  "static": 64,
+  "static": 63,
   "public": 0,
-  "reverse": 64,
+  "reverse": 63,
   "groups": [
     "AUTO",
     "AUTO-STATIC",
     "AUTO-US",
     "AUTO-CA",
-    "AUTO-DE",
-    "AUTO-IT",
     "AUTO-GB",
-    "AUTO-NL",
     "AUTO-ES",
+    "AUTO-IT",
+    "AUTO-DE",
     "AUTO-FI",
+    "AUTO-NL",
     "AUTO-FR",
     "AUTO-PL",
     "AUTO-KR",
@@ -61,5 +63,5 @@
   ],
   "token_expiry_min": null,
   "token_expiry_max": null,
-  "next_refresh_due": "2026-12-05 07:27 CST"
+  "next_refresh_due": "2026-12-05 08:09 CST"
 }
