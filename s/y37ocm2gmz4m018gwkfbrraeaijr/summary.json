@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11 23:10:42 CST",
+  "generated_at": "2026-12-12 00:09:15 CST",
   "candidates": 71,
   "final": 81,
   "filtered": {},
@@ -11,9 +11,9 @@
     "US": 8,
     "CA": 6,
     "GB": 13,
+    "FR": 6,
     "DE": 5,
     "ES": 7,
-    "FR": 6,
     "IT": 2,
     "NL": 7,
     "CH": 3,
@@ -37,9 +37,9 @@
     "AUTO-US",
     "AUTO-CA",
     "AUTO-GB",
+    "AUTO-FR",
     "AUTO-DE",
     "AUTO-ES",
-    "AUTO-FR",
     "AUTO-IT",
     "AUTO-NL",
     "AUTO-CH",
@@ -61,5 +61,5 @@
   ],
   "token_expiry_min": null,
   "token_expiry_max": null,
-  "next_refresh_due": "2026-12-12 02:10 CST"
+  "next_refresh_due": "2026-12-12 03:09 CST"
 }
