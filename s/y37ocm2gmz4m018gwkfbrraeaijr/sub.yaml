@@ -19,7 +19,7 @@ proxies:
 - name: '[CA] CAP-01 static'
   type: hysteria2
   server: 66.70.179.198
-  port: 8445
+  port: 8446
   password: capadm0121188a:mF0JwWCUwwH2iVUJLhUfDL20
   sni: vpn.local
   skip-cert-verify: true
@@ -32,17 +32,17 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: H12pAAJYL
   udp: true
-- name: '[US] FV-01 static #4'
+- name: '[CA] FV-01 static'
   type: ss
-  server: 38.99.82.34
+  server: 134.195.198.163
   port: 443
   cipher: chacha20-ietf-poly1305
-  password: TyWIy6paiFUX
+  password: PmCqK98WqhSC
   udp: true
 - name: '[CA] CAP-01 static #2'
   type: hysteria2
   server: 66.70.179.198
-  port: 8444
+  port: 8445
   password: capadm0121188a:mF0JwWCUwwH2iVUJLhUfDL20
   sni: vpn.local
   skip-cert-verify: true
@@ -57,12 +57,12 @@ proxies:
   skip-cert-verify: true
   obfs: salamander
   obfs-password: B50trH7TnbvvBsqf
-- name: '[CA] FV-01 static'
+- name: '[US] FV-01 static #4'
   type: ss
-  server: 134.195.198.163
+  server: 38.99.82.34
   port: 443
   cipher: chacha20-ietf-poly1305
-  password: PmCqK98WqhSC
+  password: TyWIy6paiFUX
   udp: true
 - name: '[CA] CAP-01 static #4'
   type: vless
@@ -80,12 +80,48 @@ proxies:
 - name: '[CA] CAP-01 static #5'
   type: hysteria2
   server: 66.70.179.198
-  port: 8446
+  port: 8444
   password: capadm0121188a:mF0JwWCUwwH2iVUJLhUfDL20
   sni: vpn.local
   skip-cert-verify: true
   obfs: salamander
   obfs-password: B50trH7TnbvvBsqf
+- name: '[DE] CAP-01 static'
+  type: hysteria2
+  server: 89.163.239.238
+  port: 8446
+  password: capadm541bb988:9jJe6TXbuhsCIr5HoIRDrqK0
+  sni: vpn.local
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: lBMApke34h6s7Lsb
+- name: '[FR] CAP-01 static'
+  type: hysteria2
+  server: 51.77.217.70
+  port: 8445
+  password: capadma26f24cf:FJh3guz0LQX3EXu2KugIilZh
+  sni: vpn.local
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: 4ZK10qYjPHLxpNwQ
+- name: '[FR] CAP-01 static #2'
+  type: hysteria2
+  server: 51.77.217.70
+  port: 8444
+  password: capadma26f24cf:FJh3guz0LQX3EXu2KugIilZh
+  sni: vpn.local
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: 4ZK10qYjPHLxpNwQ
+- name: '[ES] CAP-01 static'
+  type: hysteria2
+  server: 212.227.235.66
+  port: 8446
+  password: capadm912be8e6:IltQihbQs5HQrO3J4vklsQs9
+  sni: vpn.local
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: BRSoROSPGCIHlaUB
 - name: '[GB] CAP-01 static'
   type: hysteria2
   server: 51.89.194.151
@@ -104,51 +140,6 @@ proxies:
   skip-cert-verify: true
   obfs: salamander
   obfs-password: rmPifBmgj3g17UcS
-- name: '[DE] CAP-01 static'
-  type: hysteria2
-  server: 89.163.239.238
-  port: 8447
-  password: capadm541bb988:9jJe6TXbuhsCIr5HoIRDrqK0
-  sni: vpn.local
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: lBMApke34h6s7Lsb
-- name: '[DE] CAP-01 static #2'
-  type: hysteria2
-  server: 89.163.239.238
-  port: 8446
-  password: capadm541bb988:9jJe6TXbuhsCIr5HoIRDrqK0
-  sni: vpn.local
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: lBMApke34h6s7Lsb
-- name: '[DE] CAP-01 static #3'
-  type: hysteria2
-  server: 89.163.239.238
-  port: 8444
-  password: capadm541bb988:9jJe6TXbuhsCIr5HoIRDrqK0
-  sni: vpn.local
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: lBMApke34h6s7Lsb
-- name: '[FR] CAP-01 static'
-  type: hysteria2
-  server: 51.77.217.70
-  port: 8444
-  password: capadma26f24cf:FJh3guz0LQX3EXu2KugIilZh
-  sni: vpn.local
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: 4ZK10qYjPHLxpNwQ
-- name: '[GB] CAP-01 static #3'
-  type: hysteria2
-  server: 51.89.194.151
-  port: 8444
-  password: capadm402393c2:nAtbMaTZhREvAsAS1afUty5W
-  sni: vpn.local
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: rmPifBmgj3g17UcS
 - name: '[IT] CAP-01 static'
   type: hysteria2
   server: 57.131.38.163
@@ -158,24 +149,6 @@ proxies:
   skip-cert-verify: true
   obfs: salamander
   obfs-password: gRYeRyVrYOvGGOxi
-- name: '[FR] CAP-01 static #2'
-  type: hysteria2
-  server: 51.77.217.70
-  port: 8446
-  password: capadma26f24cf:FJh3guz0LQX3EXu2KugIilZh
-  sni: vpn.local
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: 4ZK10qYjPHLxpNwQ
-- name: '[GB] CAP-01 static #4'
-  type: hysteria2
-  server: 46.250.240.80
-  port: 8446
-  password: capadm107b6b31:x9lCXcevA4axCKSgEcx3iJIR
-  sni: vpn.local
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: dAvsa04Tjjfej8zK
 - name: '[GB] FV-01 static'
   type: ss
   server: 66.163.117.245
@@ -183,32 +156,55 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: n87cM0Lv7Y3T
   udp: true
+- name: '[ES] CAP-01 static #2'
+  type: hysteria2
+  server: 212.227.235.66
+  port: 8445
+  password: capadm912be8e6:IltQihbQs5HQrO3J4vklsQs9
+  sni: vpn.local
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: BRSoROSPGCIHlaUB
+- name: '[GB] CAP-01 static #3'
+  type: hysteria2
+  server: 51.89.194.151
+  port: 8444
+  password: capadm402393c2:nAtbMaTZhREvAsAS1afUty5W
+  sni: vpn.local
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: rmPifBmgj3g17UcS
+- name: '[DE] CAP-01 static #2'
+  type: hysteria2
+  server: 89.163.239.238
+  port: 8447
+  password: capadm541bb988:9jJe6TXbuhsCIr5HoIRDrqK0
+  sni: vpn.local
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: lBMApke34h6s7Lsb
+- name: '[FR] FV-01 static'
+  type: ss
+  server: 23.162.152.245
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: ySGkGhr2sKHV
+  udp: true
 - name: '[NL] FV-01 static'
+  type: ss
+  server: 108.181.124.226
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: 6daLqV3AjUb3
+  udp: true
+- name: '[NL] FV-01 static #2'
   type: ss
   server: 108.181.122.170
   port: 443
   cipher: chacha20-ietf-poly1305
   password: CJmTCCx7Ltud
   udp: true
-- name: '[ES] CAP-01 static'
-  type: hysteria2
-  server: 212.227.235.66
-  port: 8447
-  password: capadm912be8e6:IltQihbQs5HQrO3J4vklsQs9
-  sni: vpn.local
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: BRSoROSPGCIHlaUB
-- name: '[FR] CAP-01 static #3'
-  type: hysteria2
-  server: 51.77.217.70
-  port: 8445
-  password: capadma26f24cf:FJh3guz0LQX3EXu2KugIilZh
-  sni: vpn.local
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: 4ZK10qYjPHLxpNwQ
-- name: '[GB] CAP-01 static #5'
+- name: '[GB] CAP-01 static #4'
   type: vless
   server: 46.250.250.149
   port: 2053
@@ -221,29 +217,15 @@ proxies:
     public-key: zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE
     short-id: 1ae3e2a180b2e0f8
   skip-cert-verify: false
-- name: '[FR] FV-01 static'
-  type: ss
-  server: 23.162.152.245
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: ySGkGhr2sKHV
-  udp: true
-- name: '[NL] FV-01 static #2'
-  type: ss
-  server: 108.181.124.226
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: 6daLqV3AjUb3
-  udp: true
-- name: '[GB] CAP-01 static #6'
+- name: '[FI] CAP-01 static'
   type: hysteria2
-  server: 46.250.250.149
-  port: 8444
-  password: capadm846529de:fDltA44fHPR5OcTUeCTeZT0p
+  server: 95.216.27.15
+  port: 8445
+  password: capadm258b1ab7:C4wYg47vEaPHbS7sk8CVhbXO
   sni: vpn.local
   skip-cert-verify: true
   obfs: salamander
-  obfs-password: JnYmDvvdgxbxVLo7
+  obfs-password: RdUhzis2KPCYxV3y
 - name: '[DE] FV-01 static'
   type: ss
   server: 136.176.66.193
@@ -251,15 +233,24 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: SWBJ2eOCrLJkAAA
   udp: true
-- name: '[FI] CAP-01 static'
+- name: '[NL] CAP-01 static'
   type: hysteria2
-  server: 95.216.27.15
-  port: 8446
-  password: capadm258b1ab7:C4wYg47vEaPHbS7sk8CVhbXO
+  server: 51.15.16.68
+  port: 8447
+  password: capadmae6e0190:moJK4Js1rEdUv1eWIqyjX1QB
   sni: vpn.local
   skip-cert-verify: true
   obfs: salamander
-  obfs-password: RdUhzis2KPCYxV3y
+  obfs-password: HVD1C0uyo38mMz8B
+- name: '[GB] CAP-01 static #5'
+  type: hysteria2
+  server: 46.250.240.80
+  port: 8444
+  password: capadm107b6b31:x9lCXcevA4axCKSgEcx3iJIR
+  sni: vpn.local
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: dAvsa04Tjjfej8zK
 - name: '[FI] CAP-01 static #2'
   type: hysteria2
   server: 95.216.27.15
@@ -269,21 +260,7 @@ proxies:
   skip-cert-verify: true
   obfs: salamander
   obfs-password: RdUhzis2KPCYxV3y
-- name: '[CH] FV-01 static'
-  type: ss
-  server: 208.69.78.133
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: ncIkubmoDGslAA
-  udp: true
-- name: '[ES] FV-01 static'
-  type: ss
-  server: 108.181.121.178
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: WSyL4XTwNsdv
-  udp: true
-- name: '[GB] CAP-01 static #7'
+- name: '[GB] CAP-01 static #6'
   type: vless
   server: 51.89.194.151
   port: 2053
@@ -296,49 +273,85 @@ proxies:
     public-key: OZR8SI6JUFl7nNcJHJb9gMFs_l9so3FRoYVHGNE9MFA
     short-id: c36042c276917a43
   skip-cert-verify: false
-- name: '[GB] CAP-01 static #8'
+- name: '[CH] FV-01 static'
+  type: ss
+  server: 208.69.78.133
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: ncIkubmoDGslAA
+  udp: true
+- name: '[FR] CAP-01 static #3'
   type: hysteria2
-  server: 46.250.240.80
-  port: 8444
-  password: capadm107b6b31:x9lCXcevA4axCKSgEcx3iJIR
+  server: 51.77.217.70
+  port: 8446
+  password: capadma26f24cf:FJh3guz0LQX3EXu2KugIilZh
   sni: vpn.local
   skip-cert-verify: true
   obfs: salamander
-  obfs-password: dAvsa04Tjjfej8zK
-- name: '[FI] CAP-01 static #3'
-  type: hysteria2
-  server: 95.216.27.15
-  port: 8445
-  password: capadm258b1ab7:C4wYg47vEaPHbS7sk8CVhbXO
-  sni: vpn.local
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: RdUhzis2KPCYxV3y
-- name: '[GB] CAP-01 static #9'
-  type: hysteria2
-  server: 46.250.240.80
-  port: 8445
-  password: capadm107b6b31:x9lCXcevA4axCKSgEcx3iJIR
-  sni: vpn.local
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: dAvsa04Tjjfej8zK
-- name: '[ES] CAP-01 static #2'
+  obfs-password: 4ZK10qYjPHLxpNwQ
+- name: '[ES] CAP-01 static #3'
   type: hysteria2
   server: 212.227.235.66
-  port: 8445
+  port: 8447
   password: capadm912be8e6:IltQihbQs5HQrO3J4vklsQs9
   sni: vpn.local
   skip-cert-verify: true
   obfs: salamander
   obfs-password: BRSoROSPGCIHlaUB
-- name: '[ES] FV-01 static #2'
-  type: ss
-  server: 108.181.121.170
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: qItG8SueYQcP
-  udp: true
+- name: '[GB] CAP-01 static #7'
+  type: hysteria2
+  server: 46.250.240.80
+  port: 8447
+  password: capadm107b6b31:x9lCXcevA4axCKSgEcx3iJIR
+  sni: vpn.local
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: dAvsa04Tjjfej8zK
+- name: '[GB] CAP-01 static #8'
+  type: hysteria2
+  server: 46.250.240.80
+  port: 8445
+  password: capadm107b6b31:x9lCXcevA4axCKSgEcx3iJIR
+  sni: vpn.local
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: dAvsa04Tjjfej8zK
+- name: '[NL] CAP-01 static #2'
+  type: hysteria2
+  server: 51.15.16.68
+  port: 8446
+  password: capadmae6e0190:moJK4Js1rEdUv1eWIqyjX1QB
+  sni: vpn.local
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: HVD1C0uyo38mMz8B
+- name: '[FI] CAP-01 static #3'
+  type: hysteria2
+  server: 95.216.27.15
+  port: 8446
+  password: capadm258b1ab7:C4wYg47vEaPHbS7sk8CVhbXO
+  sni: vpn.local
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: RdUhzis2KPCYxV3y
+- name: '[PL] CAP-01 static'
+  type: hysteria2
+  server: 54.37.136.194
+  port: 8444
+  password: capadm9020594b:KO8VzRUMXtScdlkOszSE57Dj
+  sni: vpn.local
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: XXUIoiNwCXXaiJE8
+- name: '[ES] CAP-01 static #4'
+  type: hysteria2
+  server: 212.227.235.66
+  port: 8444
+  password: capadm912be8e6:IltQihbQs5HQrO3J4vklsQs9
+  sni: vpn.local
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: BRSoROSPGCIHlaUB
 - name: '[CH] CAP-01 static'
   type: hysteria2
   server: 208.69.78.217
@@ -348,6 +361,24 @@ proxies:
   skip-cert-verify: true
   obfs: salamander
   obfs-password: 3KKW5w04iMrRqFeN
+- name: '[GB] CAP-01 static #9'
+  type: hysteria2
+  server: 46.250.240.80
+  port: 8446
+  password: capadm107b6b31:x9lCXcevA4axCKSgEcx3iJIR
+  sni: vpn.local
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: dAvsa04Tjjfej8zK
+- name: '[FI] CAP-01 static #4'
+  type: hysteria2
+  server: 95.216.27.15
+  port: 8447
+  password: capadm258b1ab7:C4wYg47vEaPHbS7sk8CVhbXO
+  sni: vpn.local
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: RdUhzis2KPCYxV3y
 - name: '[CH] CAP-01 static #2'
   type: vless
   server: 208.69.78.217
@@ -361,7 +392,29 @@ proxies:
     public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
     short-id: e5bf7369f94cab43
   skip-cert-verify: false
-- name: '[ES] CAP-01 static #3'
+- name: '[IT] CAP-01 static #2'
+  type: vless
+  server: 57.131.38.163
+  port: 2053
+  uuid: 06184d34-c8c0-403b-9df7-f5cbd865650f
+  network: tcp
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: r0dikfj3S7_pyyxCvciNVDIlCHhM3JUgWbqCOOeAIVI
+    short-id: 26add55edd7d1e11
+  skip-cert-verify: false
+- name: '[DE] CAP-01 static #3'
+  type: hysteria2
+  server: 89.163.239.238
+  port: 8444
+  password: capadm541bb988:9jJe6TXbuhsCIr5HoIRDrqK0
+  sni: vpn.local
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: lBMApke34h6s7Lsb
+- name: '[ES] CAP-01 static #5'
   type: vless
   server: 212.227.235.66
   port: 2053
@@ -373,6 +426,19 @@ proxies:
   reality-opts:
     public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
     short-id: 385366c80310403d
+  skip-cert-verify: false
+- name: '[PL] CAP-01 static #2'
+  type: vless
+  server: 54.37.136.194
+  port: 2053
+  uuid: 9958519e-fd0b-4e73-8169-68d807f35c69
+  network: tcp
+  tls: true
+  servername: www.apple.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: pm3ipyg_kGjvoIz3_y1nm4BnrknM6JevsjKPv9kgWw8
+    short-id: c11f8da39d01266b
   skip-cert-verify: false
 - name: '[FR] CAP-01 static #4'
   type: vless
@@ -387,86 +453,17 @@ proxies:
     public-key: ekzDelSQeyL_mkDLybS2AbFV4Iw5zA632HfEmAUnSHA
     short-id: a20cbc598110b179
   skip-cert-verify: false
-- name: '[ES] CAP-01 static #4'
-  type: hysteria2
-  server: 212.227.235.66
-  port: 8444
-  password: capadm912be8e6:IltQihbQs5HQrO3J4vklsQs9
-  sni: vpn.local
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: BRSoROSPGCIHlaUB
-- name: '[PL] CAP-01 static'
-  type: hysteria2
-  server: 54.37.136.194
-  port: 8444
-  password: capadm9020594b:KO8VzRUMXtScdlkOszSE57Dj
-  sni: vpn.local
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: XXUIoiNwCXXaiJE8
-- name: '[FI] CAP-01 static #4'
-  type: hysteria2
-  server: 95.216.27.15
-  port: 8447
-  password: capadm258b1ab7:C4wYg47vEaPHbS7sk8CVhbXO
-  sni: vpn.local
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: RdUhzis2KPCYxV3y
-- name: '[GB] CAP-01 static #10'
-  type: hysteria2
-  server: 46.250.240.80
-  port: 8447
-  password: capadm107b6b31:x9lCXcevA4axCKSgEcx3iJIR
-  sni: vpn.local
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: dAvsa04Tjjfej8zK
-- name: '[NL] CAP-01 static'
+- name: '[ES] FV-01 static'
+  type: ss
+  server: 108.181.121.178
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: WSyL4XTwNsdv
+  udp: true
+- name: '[NL] CAP-01 static #3'
   type: hysteria2
   server: 51.15.16.68
-  port: 8445
-  password: capadmae6e0190:moJK4Js1rEdUv1eWIqyjX1QB
-  sni: vpn.local
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: HVD1C0uyo38mMz8B
-- name: '[IT] CAP-01 static #2'
-  type: vless
-  server: 57.131.38.163
-  port: 2053
-  uuid: 06184d34-c8c0-403b-9df7-f5cbd865650f
-  network: tcp
-  tls: true
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: r0dikfj3S7_pyyxCvciNVDIlCHhM3JUgWbqCOOeAIVI
-    short-id: 26add55edd7d1e11
-  skip-cert-verify: false
-- name: '[ES] CAP-01 static #5'
-  type: hysteria2
-  server: 212.227.235.66
-  port: 8446
-  password: capadm912be8e6:IltQihbQs5HQrO3J4vklsQs9
-  sni: vpn.local
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: BRSoROSPGCIHlaUB
-- name: '[GB] CAP-01 static #11'
-  type: hysteria2
-  server: 51.89.194.151
-  port: 8447
-  password: capadm402393c2:nAtbMaTZhREvAsAS1afUty5W
-  sni: vpn.local
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: rmPifBmgj3g17UcS
-- name: '[NL] CAP-01 static #2'
-  type: hysteria2
-  server: 51.15.16.68
-  port: 8447
+  port: 8444
   password: capadmae6e0190:moJK4Js1rEdUv1eWIqyjX1QB
   sni: vpn.local
   skip-cert-verify: true
@@ -481,19 +478,13 @@ proxies:
   skip-cert-verify: true
   obfs: salamander
   obfs-password: 4ZK10qYjPHLxpNwQ
-- name: '[PL] CAP-01 static #2'
-  type: vless
-  server: 54.37.136.194
-  port: 2053
-  uuid: 9958519e-fd0b-4e73-8169-68d807f35c69
-  network: tcp
-  tls: true
-  servername: www.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: pm3ipyg_kGjvoIz3_y1nm4BnrknM6JevsjKPv9kgWw8
-    short-id: c11f8da39d01266b
-  skip-cert-verify: false
+- name: '[ES] FV-01 static #2'
+  type: ss
+  server: 108.181.121.170
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: qItG8SueYQcP
+  udp: true
 - name: '[DE] CAP-01 static #4'
   type: hysteria2
   server: 89.163.239.238
@@ -512,7 +503,7 @@ proxies:
   skip-cert-verify: true
   obfs: salamander
   obfs-password: NJGeudnh1XyVY5AB
-- name: '[NL] CAP-01 static #3'
+- name: '[NL] CAP-01 static #4'
   type: vless
   server: 51.15.16.68
   port: 2053
@@ -528,16 +519,34 @@ proxies:
 - name: '[IN] CAP-01 static #2'
   type: hysteria2
   server: 194.61.31.126
-  port: 8447
+  port: 8444
   password: capadmf1d2526a:IsKN4g2zs8HJo5yTpNcg3YZ1
   sni: vpn.local
   skip-cert-verify: true
   obfs: salamander
   obfs-password: NJGeudnh1XyVY5AB
+- name: '[GB] CAP-01 static #10'
+  type: hysteria2
+  server: 51.89.194.151
+  port: 8447
+  password: capadm402393c2:nAtbMaTZhREvAsAS1afUty5W
+  sni: vpn.local
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: rmPifBmgj3g17UcS
+- name: '[GB] CAP-01 static #11'
+  type: hysteria2
+  server: 46.250.250.149
+  port: 8444
+  password: capadm846529de:fDltA44fHPR5OcTUeCTeZT0p
+  sni: vpn.local
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: JnYmDvvdgxbxVLo7
 - name: '[IN] CAP-01 static #3'
   type: hysteria2
   server: 194.61.31.126
-  port: 8444
+  port: 8446
   password: capadmf1d2526a:IsKN4g2zs8HJo5yTpNcg3YZ1
   sni: vpn.local
   skip-cert-verify: true
@@ -559,12 +568,21 @@ proxies:
 - name: '[IN] CAP-01 static #4'
   type: hysteria2
   server: 194.61.31.126
-  port: 8446
+  port: 8447
   password: capadmf1d2526a:IsKN4g2zs8HJo5yTpNcg3YZ1
   sni: vpn.local
   skip-cert-verify: true
   obfs: salamander
   obfs-password: NJGeudnh1XyVY5AB
+- name: '[NL] CAP-01 static #5'
+  type: hysteria2
+  server: 51.15.16.68
+  port: 8445
+  password: capadmae6e0190:moJK4Js1rEdUv1eWIqyjX1QB
+  sni: vpn.local
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: HVD1C0uyo38mMz8B
 - name: '[KR] CAP-01 static'
   type: hysteria2
   server: 151.245.106.49
@@ -574,37 +592,6 @@ proxies:
   skip-cert-verify: true
   obfs: salamander
   obfs-password: fk3DSQNLbIL0LtFl
-- name: '[NL] CAP-01 static #4'
-  type: hysteria2
-  server: 51.15.16.68
-  port: 8444
-  password: capadmae6e0190:moJK4Js1rEdUv1eWIqyjX1QB
-  sni: vpn.local
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: HVD1C0uyo38mMz8B
-- name: '[GB] CAP-01 static #12'
-  type: vless
-  server: 46.250.240.80
-  port: 2053
-  uuid: f7fa5a16-1279-46ba-ac18-001b41884080
-  network: tcp
-  tls: true
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE
-    short-id: 3611e663b53177f2
-  skip-cert-verify: false
-- name: '[NL] CAP-01 static #5'
-  type: hysteria2
-  server: 51.15.16.68
-  port: 8446
-  password: capadmae6e0190:moJK4Js1rEdUv1eWIqyjX1QB
-  sni: vpn.local
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: HVD1C0uyo38mMz8B
 - name: '[IN] CAP-01 static #5'
   type: vless
   server: 194.61.31.126
@@ -617,6 +604,19 @@ proxies:
   reality-opts:
     public-key: 5_-ncZs7cENEH51O_uM5YeF3psaKwQLoFNXjj5HztGI
     short-id: 83877c9bc8b1934e
+  skip-cert-verify: false
+- name: '[GB] CAP-01 static #12'
+  type: vless
+  server: 46.250.240.80
+  port: 2053
+  uuid: f7fa5a16-1279-46ba-ac18-001b41884080
+  network: tcp
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE
+    short-id: 3611e663b53177f2
   skip-cert-verify: false
 - name: '[KR] CAP-01 static #2'
   type: vless
@@ -739,68 +739,68 @@ proxy-groups:
   - '[US] FV-01 static #2'
   - '[CA] CAP-01 static'
   - '[US] FV-01 static #3'
-  - '[US] FV-01 static #4'
+  - '[CA] FV-01 static'
   - '[CA] CAP-01 static #2'
   - '[CA] CAP-01 static #3'
-  - '[CA] FV-01 static'
+  - '[US] FV-01 static #4'
   - '[CA] CAP-01 static #4'
   - '[CA] CAP-01 static #5'
+  - '[DE] CAP-01 static'
+  - '[FR] CAP-01 static'
+  - '[FR] CAP-01 static #2'
+  - '[ES] CAP-01 static'
   - '[GB] CAP-01 static'
   - '[GB] CAP-01 static #2'
-  - '[DE] CAP-01 static'
-  - '[DE] CAP-01 static #2'
-  - '[DE] CAP-01 static #3'
-  - '[FR] CAP-01 static'
-  - '[GB] CAP-01 static #3'
   - '[IT] CAP-01 static'
-  - '[FR] CAP-01 static #2'
-  - '[GB] CAP-01 static #4'
   - '[GB] FV-01 static'
-  - '[NL] FV-01 static'
-  - '[ES] CAP-01 static'
-  - '[FR] CAP-01 static #3'
-  - '[GB] CAP-01 static #5'
+  - '[ES] CAP-01 static #2'
+  - '[GB] CAP-01 static #3'
+  - '[DE] CAP-01 static #2'
   - '[FR] FV-01 static'
+  - '[NL] FV-01 static'
   - '[NL] FV-01 static #2'
-  - '[GB] CAP-01 static #6'
-  - '[DE] FV-01 static'
+  - '[GB] CAP-01 static #4'
   - '[FI] CAP-01 static'
+  - '[DE] FV-01 static'
+  - '[NL] CAP-01 static'
+  - '[GB] CAP-01 static #5'
   - '[FI] CAP-01 static #2'
+  - '[GB] CAP-01 static #6'
   - '[CH] FV-01 static'
-  - '[ES] FV-01 static'
+  - '[FR] CAP-01 static #3'
+  - '[ES] CAP-01 static #3'
   - '[GB] CAP-01 static #7'
   - '[GB] CAP-01 static #8'
-  - '[FI] CAP-01 static #3'
-  - '[GB] CAP-01 static #9'
-  - '[ES] CAP-01 static #2'
-  - '[ES] FV-01 static #2'
-  - '[CH] CAP-01 static'
-  - '[CH] CAP-01 static #2'
-  - '[ES] CAP-01 static #3'
-  - '[FR] CAP-01 static #4'
-  - '[ES] CAP-01 static #4'
-  - '[PL] CAP-01 static'
-  - '[FI] CAP-01 static #4'
-  - '[GB] CAP-01 static #10'
-  - '[NL] CAP-01 static'
-  - '[IT] CAP-01 static #2'
-  - '[ES] CAP-01 static #5'
-  - '[GB] CAP-01 static #11'
   - '[NL] CAP-01 static #2'
-  - '[FR] CAP-01 static #5'
+  - '[FI] CAP-01 static #3'
+  - '[PL] CAP-01 static'
+  - '[ES] CAP-01 static #4'
+  - '[CH] CAP-01 static'
+  - '[GB] CAP-01 static #9'
+  - '[FI] CAP-01 static #4'
+  - '[CH] CAP-01 static #2'
+  - '[IT] CAP-01 static #2'
+  - '[DE] CAP-01 static #3'
+  - '[ES] CAP-01 static #5'
   - '[PL] CAP-01 static #2'
+  - '[FR] CAP-01 static #4'
+  - '[ES] FV-01 static'
+  - '[NL] CAP-01 static #3'
+  - '[FR] CAP-01 static #5'
+  - '[ES] FV-01 static #2'
   - '[DE] CAP-01 static #4'
   - '[IN] CAP-01 static'
-  - '[NL] CAP-01 static #3'
+  - '[NL] CAP-01 static #4'
   - '[IN] CAP-01 static #2'
+  - '[GB] CAP-01 static #10'
+  - '[GB] CAP-01 static #11'
   - '[IN] CAP-01 static #3'
   - '[FI] CAP-01 static #5'
   - '[IN] CAP-01 static #4'
-  - '[KR] CAP-01 static'
-  - '[NL] CAP-01 static #4'
-  - '[GB] CAP-01 static #12'
   - '[NL] CAP-01 static #5'
+  - '[KR] CAP-01 static'
   - '[IN] CAP-01 static #5'
+  - '[GB] CAP-01 static #12'
   - '[KR] CAP-01 static #2'
   - e1
   - e2-JP
@@ -823,68 +823,68 @@ proxy-groups:
   - '[US] FV-01 static #2'
   - '[CA] CAP-01 static'
   - '[US] FV-01 static #3'
-  - '[US] FV-01 static #4'
+  - '[CA] FV-01 static'
   - '[CA] CAP-01 static #2'
   - '[CA] CAP-01 static #3'
-  - '[CA] FV-01 static'
+  - '[US] FV-01 static #4'
   - '[CA] CAP-01 static #4'
   - '[CA] CAP-01 static #5'
+  - '[DE] CAP-01 static'
+  - '[FR] CAP-01 static'
+  - '[FR] CAP-01 static #2'
+  - '[ES] CAP-01 static'
   - '[GB] CAP-01 static'
   - '[GB] CAP-01 static #2'
-  - '[DE] CAP-01 static'
-  - '[DE] CAP-01 static #2'
-  - '[DE] CAP-01 static #3'
-  - '[FR] CAP-01 static'
-  - '[GB] CAP-01 static #3'
   - '[IT] CAP-01 static'
-  - '[FR] CAP-01 static #2'
-  - '[GB] CAP-01 static #4'
   - '[GB] FV-01 static'
-  - '[NL] FV-01 static'
-  - '[ES] CAP-01 static'
-  - '[FR] CAP-01 static #3'
-  - '[GB] CAP-01 static #5'
+  - '[ES] CAP-01 static #2'
+  - '[GB] CAP-01 static #3'
+  - '[DE] CAP-01 static #2'
   - '[FR] FV-01 static'
+  - '[NL] FV-01 static'
   - '[NL] FV-01 static #2'
-  - '[GB] CAP-01 static #6'
-  - '[DE] FV-01 static'
+  - '[GB] CAP-01 static #4'
   - '[FI] CAP-01 static'
+  - '[DE] FV-01 static'
+  - '[NL] CAP-01 static'
+  - '[GB] CAP-01 static #5'
   - '[FI] CAP-01 static #2'
+  - '[GB] CAP-01 static #6'
   - '[CH] FV-01 static'
-  - '[ES] FV-01 static'
+  - '[FR] CAP-01 static #3'
+  - '[ES] CAP-01 static #3'
   - '[GB] CAP-01 static #7'
   - '[GB] CAP-01 static #8'
-  - '[FI] CAP-01 static #3'
-  - '[GB] CAP-01 static #9'
-  - '[ES] CAP-01 static #2'
-  - '[ES] FV-01 static #2'
-  - '[CH] CAP-01 static'
-  - '[CH] CAP-01 static #2'
-  - '[ES] CAP-01 static #3'
-  - '[FR] CAP-01 static #4'
-  - '[ES] CAP-01 static #4'
-  - '[PL] CAP-01 static'
-  - '[FI] CAP-01 static #4'
-  - '[GB] CAP-01 static #10'
-  - '[NL] CAP-01 static'
-  - '[IT] CAP-01 static #2'
-  - '[ES] CAP-01 static #5'
-  - '[GB] CAP-01 static #11'
   - '[NL] CAP-01 static #2'
-  - '[FR] CAP-01 static #5'
+  - '[FI] CAP-01 static #3'
+  - '[PL] CAP-01 static'
+  - '[ES] CAP-01 static #4'
+  - '[CH] CAP-01 static'
+  - '[GB] CAP-01 static #9'
+  - '[FI] CAP-01 static #4'
+  - '[CH] CAP-01 static #2'
+  - '[IT] CAP-01 static #2'
+  - '[DE] CAP-01 static #3'
+  - '[ES] CAP-01 static #5'
   - '[PL] CAP-01 static #2'
+  - '[FR] CAP-01 static #4'
+  - '[ES] FV-01 static'
+  - '[NL] CAP-01 static #3'
+  - '[FR] CAP-01 static #5'
+  - '[ES] FV-01 static #2'
   - '[DE] CAP-01 static #4'
   - '[IN] CAP-01 static'
-  - '[NL] CAP-01 static #3'
+  - '[NL] CAP-01 static #4'
   - '[IN] CAP-01 static #2'
+  - '[GB] CAP-01 static #10'
+  - '[GB] CAP-01 static #11'
   - '[IN] CAP-01 static #3'
   - '[FI] CAP-01 static #5'
   - '[IN] CAP-01 static #4'
-  - '[KR] CAP-01 static'
-  - '[NL] CAP-01 static #4'
-  - '[GB] CAP-01 static #12'
   - '[NL] CAP-01 static #5'
+  - '[KR] CAP-01 static'
   - '[IN] CAP-01 static #5'
+  - '[GB] CAP-01 static #12'
   - '[KR] CAP-01 static #2'
 - name: AUTO-US
   type: url-test
@@ -905,31 +905,11 @@ proxy-groups:
   lazy: false
   proxies:
   - '[CA] CAP-01 static'
+  - '[CA] FV-01 static'
   - '[CA] CAP-01 static #2'
   - '[CA] CAP-01 static #3'
-  - '[CA] FV-01 static'
   - '[CA] CAP-01 static #4'
   - '[CA] CAP-01 static #5'
-- name: AUTO-GB
-  type: url-test
-  url: https://www.gstatic.com/generate_204
-  interval: 300
-  tolerance: 50
-  lazy: false
-  proxies:
-  - '[GB] CAP-01 static'
-  - '[GB] CAP-01 static #2'
-  - '[GB] CAP-01 static #3'
-  - '[GB] CAP-01 static #4'
-  - '[GB] FV-01 static'
-  - '[GB] CAP-01 static #5'
-  - '[GB] CAP-01 static #6'
-  - '[GB] CAP-01 static #7'
-  - '[GB] CAP-01 static #8'
-  - '[GB] CAP-01 static #9'
-  - '[GB] CAP-01 static #10'
-  - '[GB] CAP-01 static #11'
-  - '[GB] CAP-01 static #12'
 - name: AUTO-DE
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -939,8 +919,8 @@ proxy-groups:
   proxies:
   - '[DE] CAP-01 static'
   - '[DE] CAP-01 static #2'
-  - '[DE] CAP-01 static #3'
   - '[DE] FV-01 static'
+  - '[DE] CAP-01 static #3'
   - '[DE] CAP-01 static #4'
 - name: AUTO-FR
   type: url-test
@@ -951,10 +931,44 @@ proxy-groups:
   proxies:
   - '[FR] CAP-01 static'
   - '[FR] CAP-01 static #2'
-  - '[FR] CAP-01 static #3'
   - '[FR] FV-01 static'
+  - '[FR] CAP-01 static #3'
   - '[FR] CAP-01 static #4'
   - '[FR] CAP-01 static #5'
+- name: AUTO-ES
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: false
+  proxies:
+  - '[ES] CAP-01 static'
+  - '[ES] CAP-01 static #2'
+  - '[ES] CAP-01 static #3'
+  - '[ES] CAP-01 static #4'
+  - '[ES] CAP-01 static #5'
+  - '[ES] FV-01 static'
+  - '[ES] FV-01 static #2'
+- name: AUTO-GB
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: false
+  proxies:
+  - '[GB] CAP-01 static'
+  - '[GB] CAP-01 static #2'
+  - '[GB] FV-01 static'
+  - '[GB] CAP-01 static #3'
+  - '[GB] CAP-01 static #4'
+  - '[GB] CAP-01 static #5'
+  - '[GB] CAP-01 static #6'
+  - '[GB] CAP-01 static #7'
+  - '[GB] CAP-01 static #8'
+  - '[GB] CAP-01 static #9'
+  - '[GB] CAP-01 static #10'
+  - '[GB] CAP-01 static #11'
+  - '[GB] CAP-01 static #12'
 - name: AUTO-IT
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -978,20 +992,6 @@ proxy-groups:
   - '[NL] CAP-01 static #3'
   - '[NL] CAP-01 static #4'
   - '[NL] CAP-01 static #5'
-- name: AUTO-ES
-  type: url-test
-  url: https://www.gstatic.com/generate_204
-  interval: 300
-  tolerance: 50
-  lazy: false
-  proxies:
-  - '[ES] CAP-01 static'
-  - '[ES] FV-01 static'
-  - '[ES] CAP-01 static #2'
-  - '[ES] FV-01 static #2'
-  - '[ES] CAP-01 static #3'
-  - '[ES] CAP-01 static #4'
-  - '[ES] CAP-01 static #5'
 - name: AUTO-FI
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -1055,68 +1055,68 @@ proxy-groups:
   - '[US] FV-01 static #2'
   - '[CA] CAP-01 static'
   - '[US] FV-01 static #3'
-  - '[US] FV-01 static #4'
+  - '[CA] FV-01 static'
   - '[CA] CAP-01 static #2'
   - '[CA] CAP-01 static #3'
-  - '[CA] FV-01 static'
+  - '[US] FV-01 static #4'
   - '[CA] CAP-01 static #4'
   - '[CA] CAP-01 static #5'
+  - '[DE] CAP-01 static'
+  - '[FR] CAP-01 static'
+  - '[FR] CAP-01 static #2'
+  - '[ES] CAP-01 static'
   - '[GB] CAP-01 static'
   - '[GB] CAP-01 static #2'
-  - '[DE] CAP-01 static'
-  - '[DE] CAP-01 static #2'
-  - '[DE] CAP-01 static #3'
-  - '[FR] CAP-01 static'
-  - '[GB] CAP-01 static #3'
   - '[IT] CAP-01 static'
-  - '[FR] CAP-01 static #2'
-  - '[GB] CAP-01 static #4'
   - '[GB] FV-01 static'
-  - '[NL] FV-01 static'
-  - '[ES] CAP-01 static'
-  - '[FR] CAP-01 static #3'
-  - '[GB] CAP-01 static #5'
+  - '[ES] CAP-01 static #2'
+  - '[GB] CAP-01 static #3'
+  - '[DE] CAP-01 static #2'
   - '[FR] FV-01 static'
+  - '[NL] FV-01 static'
   - '[NL] FV-01 static #2'
-  - '[GB] CAP-01 static #6'
-  - '[DE] FV-01 static'
+  - '[GB] CAP-01 static #4'
   - '[FI] CAP-01 static'
+  - '[DE] FV-01 static'
+  - '[NL] CAP-01 static'
+  - '[GB] CAP-01 static #5'
   - '[FI] CAP-01 static #2'
+  - '[GB] CAP-01 static #6'
   - '[CH] FV-01 static'
-  - '[ES] FV-01 static'
+  - '[FR] CAP-01 static #3'
+  - '[ES] CAP-01 static #3'
   - '[GB] CAP-01 static #7'
   - '[GB] CAP-01 static #8'
-  - '[FI] CAP-01 static #3'
-  - '[GB] CAP-01 static #9'
-  - '[ES] CAP-01 static #2'
-  - '[ES] FV-01 static #2'
-  - '[CH] CAP-01 static'
-  - '[CH] CAP-01 static #2'
-  - '[ES] CAP-01 static #3'
-  - '[FR] CAP-01 static #4'
-  - '[ES] CAP-01 static #4'
-  - '[PL] CAP-01 static'
-  - '[FI] CAP-01 static #4'
-  - '[GB] CAP-01 static #10'
-  - '[NL] CAP-01 static'
-  - '[IT] CAP-01 static #2'
-  - '[ES] CAP-01 static #5'
-  - '[GB] CAP-01 static #11'
   - '[NL] CAP-01 static #2'
-  - '[FR] CAP-01 static #5'
+  - '[FI] CAP-01 static #3'
+  - '[PL] CAP-01 static'
+  - '[ES] CAP-01 static #4'
+  - '[CH] CAP-01 static'
+  - '[GB] CAP-01 static #9'
+  - '[FI] CAP-01 static #4'
+  - '[CH] CAP-01 static #2'
+  - '[IT] CAP-01 static #2'
+  - '[DE] CAP-01 static #3'
+  - '[ES] CAP-01 static #5'
   - '[PL] CAP-01 static #2'
+  - '[FR] CAP-01 static #4'
+  - '[ES] FV-01 static'
+  - '[NL] CAP-01 static #3'
+  - '[FR] CAP-01 static #5'
+  - '[ES] FV-01 static #2'
   - '[DE] CAP-01 static #4'
   - '[IN] CAP-01 static'
-  - '[NL] CAP-01 static #3'
+  - '[NL] CAP-01 static #4'
   - '[IN] CAP-01 static #2'
+  - '[GB] CAP-01 static #10'
+  - '[GB] CAP-01 static #11'
   - '[IN] CAP-01 static #3'
   - '[FI] CAP-01 static #5'
   - '[IN] CAP-01 static #4'
-  - '[KR] CAP-01 static'
-  - '[NL] CAP-01 static #4'
-  - '[GB] CAP-01 static #12'
   - '[NL] CAP-01 static #5'
+  - '[KR] CAP-01 static'
   - '[IN] CAP-01 static #5'
+  - '[GB] CAP-01 static #12'
   - '[KR] CAP-01 static #2'
 - name: PROXY
   type: select
@@ -1126,68 +1126,68 @@ proxy-groups:
   - '[US] FV-01 static #2'
   - '[CA] CAP-01 static'
   - '[US] FV-01 static #3'
-  - '[US] FV-01 static #4'
+  - '[CA] FV-01 static'
   - '[CA] CAP-01 static #2'
   - '[CA] CAP-01 static #3'
-  - '[CA] FV-01 static'
+  - '[US] FV-01 static #4'
   - '[CA] CAP-01 static #4'
   - '[CA] CAP-01 static #5'
+  - '[DE] CAP-01 static'
+  - '[FR] CAP-01 static'
+  - '[FR] CAP-01 static #2'
+  - '[ES] CAP-01 static'
   - '[GB] CAP-01 static'
   - '[GB] CAP-01 static #2'
-  - '[DE] CAP-01 static'
-  - '[DE] CAP-01 static #2'
-  - '[DE] CAP-01 static #3'
-  - '[FR] CAP-01 static'
-  - '[GB] CAP-01 static #3'
   - '[IT] CAP-01 static'
-  - '[FR] CAP-01 static #2'
-  - '[GB] CAP-01 static #4'
   - '[GB] FV-01 static'
-  - '[NL] FV-01 static'
-  - '[ES] CAP-01 static'
-  - '[FR] CAP-01 static #3'
-  - '[GB] CAP-01 static #5'
+  - '[ES] CAP-01 static #2'
+  - '[GB] CAP-01 static #3'
+  - '[DE] CAP-01 static #2'
   - '[FR] FV-01 static'
+  - '[NL] FV-01 static'
   - '[NL] FV-01 static #2'
-  - '[GB] CAP-01 static #6'
-  - '[DE] FV-01 static'
+  - '[GB] CAP-01 static #4'
   - '[FI] CAP-01 static'
+  - '[DE] FV-01 static'
+  - '[NL] CAP-01 static'
+  - '[GB] CAP-01 static #5'
   - '[FI] CAP-01 static #2'
+  - '[GB] CAP-01 static #6'
   - '[CH] FV-01 static'
-  - '[ES] FV-01 static'
+  - '[FR] CAP-01 static #3'
+  - '[ES] CAP-01 static #3'
   - '[GB] CAP-01 static #7'
   - '[GB] CAP-01 static #8'
-  - '[FI] CAP-01 static #3'
-  - '[GB] CAP-01 static #9'
-  - '[ES] CAP-01 static #2'
-  - '[ES] FV-01 static #2'
-  - '[CH] CAP-01 static'
-  - '[CH] CAP-01 static #2'
-  - '[ES] CAP-01 static #3'
-  - '[FR] CAP-01 static #4'
-  - '[ES] CAP-01 static #4'
-  - '[PL] CAP-01 static'
-  - '[FI] CAP-01 static #4'
-  - '[GB] CAP-01 static #10'
-  - '[NL] CAP-01 static'
-  - '[IT] CAP-01 static #2'
-  - '[ES] CAP-01 static #5'
-  - '[GB] CAP-01 static #11'
   - '[NL] CAP-01 static #2'
-  - '[FR] CAP-01 static #5'
+  - '[FI] CAP-01 static #3'
+  - '[PL] CAP-01 static'
+  - '[ES] CAP-01 static #4'
+  - '[CH] CAP-01 static'
+  - '[GB] CAP-01 static #9'
+  - '[FI] CAP-01 static #4'
+  - '[CH] CAP-01 static #2'
+  - '[IT] CAP-01 static #2'
+  - '[DE] CAP-01 static #3'
+  - '[ES] CAP-01 static #5'
   - '[PL] CAP-01 static #2'
+  - '[FR] CAP-01 static #4'
+  - '[ES] FV-01 static'
+  - '[NL] CAP-01 static #3'
+  - '[FR] CAP-01 static #5'
+  - '[ES] FV-01 static #2'
   - '[DE] CAP-01 static #4'
   - '[IN] CAP-01 static'
-  - '[NL] CAP-01 static #3'
+  - '[NL] CAP-01 static #4'
   - '[IN] CAP-01 static #2'
+  - '[GB] CAP-01 static #10'
+  - '[GB] CAP-01 static #11'
   - '[IN] CAP-01 static #3'
   - '[FI] CAP-01 static #5'
   - '[IN] CAP-01 static #4'
-  - '[KR] CAP-01 static'
-  - '[NL] CAP-01 static #4'
-  - '[GB] CAP-01 static #12'
   - '[NL] CAP-01 static #5'
+  - '[KR] CAP-01 static'
   - '[IN] CAP-01 static #5'
+  - '[GB] CAP-01 static #12'
   - '[KR] CAP-01 static #2'
 - name: AI
   type: select
@@ -1197,68 +1197,68 @@ proxy-groups:
   - '[US] FV-01 static #2'
   - '[CA] CAP-01 static'
   - '[US] FV-01 static #3'
-  - '[US] FV-01 static #4'
+  - '[CA] FV-01 static'
   - '[CA] CAP-01 static #2'
   - '[CA] CAP-01 static #3'
-  - '[CA] FV-01 static'
+  - '[US] FV-01 static #4'
   - '[CA] CAP-01 static #4'
   - '[CA] CAP-01 static #5'
+  - '[DE] CAP-01 static'
+  - '[FR] CAP-01 static'
+  - '[FR] CAP-01 static #2'
+  - '[ES] CAP-01 static'
   - '[GB] CAP-01 static'
   - '[GB] CAP-01 static #2'
-  - '[DE] CAP-01 static'
-  - '[DE] CAP-01 static #2'
-  - '[DE] CAP-01 static #3'
-  - '[FR] CAP-01 static'
-  - '[GB] CAP-01 static #3'
   - '[IT] CAP-01 static'
-  - '[FR] CAP-01 static #2'
-  - '[GB] CAP-01 static #4'
   - '[GB] FV-01 static'
-  - '[NL] FV-01 static'
-  - '[ES] CAP-01 static'
-  - '[FR] CAP-01 static #3'
-  - '[GB] CAP-01 static #5'
+  - '[ES] CAP-01 static #2'
+  - '[GB] CAP-01 static #3'
+  - '[DE] CAP-01 static #2'
   - '[FR] FV-01 static'
+  - '[NL] FV-01 static'
   - '[NL] FV-01 static #2'
-  - '[GB] CAP-01 static #6'
-  - '[DE] FV-01 static'
+  - '[GB] CAP-01 static #4'
   - '[FI] CAP-01 static'
+  - '[DE] FV-01 static'
+  - '[NL] CAP-01 static'
+  - '[GB] CAP-01 static #5'
   - '[FI] CAP-01 static #2'
+  - '[GB] CAP-01 static #6'
   - '[CH] FV-01 static'
-  - '[ES] FV-01 static'
+  - '[FR] CAP-01 static #3'
+  - '[ES] CAP-01 static #3'
   - '[GB] CAP-01 static #7'
   - '[GB] CAP-01 static #8'
-  - '[FI] CAP-01 static #3'
-  - '[GB] CAP-01 static #9'
-  - '[ES] CAP-01 static #2'
-  - '[ES] FV-01 static #2'
-  - '[CH] CAP-01 static'
-  - '[CH] CAP-01 static #2'
-  - '[ES] CAP-01 static #3'
-  - '[FR] CAP-01 static #4'
-  - '[ES] CAP-01 static #4'
-  - '[PL] CAP-01 static'
-  - '[FI] CAP-01 static #4'
-  - '[GB] CAP-01 static #10'
-  - '[NL] CAP-01 static'
-  - '[IT] CAP-01 static #2'
-  - '[ES] CAP-01 static #5'
-  - '[GB] CAP-01 static #11'
   - '[NL] CAP-01 static #2'
-  - '[FR] CAP-01 static #5'
+  - '[FI] CAP-01 static #3'
+  - '[PL] CAP-01 static'
+  - '[ES] CAP-01 static #4'
+  - '[CH] CAP-01 static'
+  - '[GB] CAP-01 static #9'
+  - '[FI] CAP-01 static #4'
+  - '[CH] CAP-01 static #2'
+  - '[IT] CAP-01 static #2'
+  - '[DE] CAP-01 static #3'
+  - '[ES] CAP-01 static #5'
   - '[PL] CAP-01 static #2'
+  - '[FR] CAP-01 static #4'
+  - '[ES] FV-01 static'
+  - '[NL] CAP-01 static #3'
+  - '[FR] CAP-01 static #5'
+  - '[ES] FV-01 static #2'
   - '[DE] CAP-01 static #4'
   - '[IN] CAP-01 static'
-  - '[NL] CAP-01 static #3'
+  - '[NL] CAP-01 static #4'
   - '[IN] CAP-01 static #2'
+  - '[GB] CAP-01 static #10'
+  - '[GB] CAP-01 static #11'
   - '[IN] CAP-01 static #3'
   - '[FI] CAP-01 static #5'
   - '[IN] CAP-01 static #4'
-  - '[KR] CAP-01 static'
-  - '[NL] CAP-01 static #4'
-  - '[GB] CAP-01 static #12'
   - '[NL] CAP-01 static #5'
+  - '[KR] CAP-01 static'
   - '[IN] CAP-01 static #5'
+  - '[GB] CAP-01 static #12'
   - '[KR] CAP-01 static #2'
 - name: Streaming
   type: select
@@ -1269,68 +1269,68 @@ proxy-groups:
   - '[US] FV-01 static #2'
   - '[CA] CAP-01 static'
   - '[US] FV-01 static #3'
-  - '[US] FV-01 static #4'
+  - '[CA] FV-01 static'
   - '[CA] CAP-01 static #2'
   - '[CA] CAP-01 static #3'
-  - '[CA] FV-01 static'
+  - '[US] FV-01 static #4'
   - '[CA] CAP-01 static #4'
   - '[CA] CAP-01 static #5'
+  - '[DE] CAP-01 static'
+  - '[FR] CAP-01 static'
+  - '[FR] CAP-01 static #2'
+  - '[ES] CAP-01 static'
   - '[GB] CAP-01 static'
   - '[GB] CAP-01 static #2'
-  - '[DE] CAP-01 static'
-  - '[DE] CAP-01 static #2'
-  - '[DE] CAP-01 static #3'
-  - '[FR] CAP-01 static'
-  - '[GB] CAP-01 static #3'
   - '[IT] CAP-01 static'
-  - '[FR] CAP-01 static #2'
-  - '[GB] CAP-01 static #4'
   - '[GB] FV-01 static'
-  - '[NL] FV-01 static'
-  - '[ES] CAP-01 static'
-  - '[FR] CAP-01 static #3'
-  - '[GB] CAP-01 static #5'
+  - '[ES] CAP-01 static #2'
+  - '[GB] CAP-01 static #3'
+  - '[DE] CAP-01 static #2'
   - '[FR] FV-01 static'
+  - '[NL] FV-01 static'
   - '[NL] FV-01 static #2'
-  - '[GB] CAP-01 static #6'
-  - '[DE] FV-01 static'
+  - '[GB] CAP-01 static #4'
   - '[FI] CAP-01 static'
+  - '[DE] FV-01 static'
+  - '[NL] CAP-01 static'
+  - '[GB] CAP-01 static #5'
   - '[FI] CAP-01 static #2'
+  - '[GB] CAP-01 static #6'
   - '[CH] FV-01 static'
-  - '[ES] FV-01 static'
+  - '[FR] CAP-01 static #3'
+  - '[ES] CAP-01 static #3'
   - '[GB] CAP-01 static #7'
   - '[GB] CAP-01 static #8'
-  - '[FI] CAP-01 static #3'
-  - '[GB] CAP-01 static #9'
-  - '[ES] CAP-01 static #2'
-  - '[ES] FV-01 static #2'
-  - '[CH] CAP-01 static'
-  - '[CH] CAP-01 static #2'
-  - '[ES] CAP-01 static #3'
-  - '[FR] CAP-01 static #4'
-  - '[ES] CAP-01 static #4'
-  - '[PL] CAP-01 static'
-  - '[FI] CAP-01 static #4'
-  - '[GB] CAP-01 static #10'
-  - '[NL] CAP-01 static'
-  - '[IT] CAP-01 static #2'
-  - '[ES] CAP-01 static #5'
-  - '[GB] CAP-01 static #11'
   - '[NL] CAP-01 static #2'
-  - '[FR] CAP-01 static #5'
+  - '[FI] CAP-01 static #3'
+  - '[PL] CAP-01 static'
+  - '[ES] CAP-01 static #4'
+  - '[CH] CAP-01 static'
+  - '[GB] CAP-01 static #9'
+  - '[FI] CAP-01 static #4'
+  - '[CH] CAP-01 static #2'
+  - '[IT] CAP-01 static #2'
+  - '[DE] CAP-01 static #3'
+  - '[ES] CAP-01 static #5'
   - '[PL] CAP-01 static #2'
+  - '[FR] CAP-01 static #4'
+  - '[ES] FV-01 static'
+  - '[NL] CAP-01 static #3'
+  - '[FR] CAP-01 static #5'
+  - '[ES] FV-01 static #2'
   - '[DE] CAP-01 static #4'
   - '[IN] CAP-01 static'
-  - '[NL] CAP-01 static #3'
+  - '[NL] CAP-01 static #4'
   - '[IN] CAP-01 static #2'
+  - '[GB] CAP-01 static #10'
+  - '[GB] CAP-01 static #11'
   - '[IN] CAP-01 static #3'
   - '[FI] CAP-01 static #5'
   - '[IN] CAP-01 static #4'
-  - '[KR] CAP-01 static'
-  - '[NL] CAP-01 static #4'
-  - '[GB] CAP-01 static #12'
   - '[NL] CAP-01 static #5'
+  - '[KR] CAP-01 static'
   - '[IN] CAP-01 static #5'
+  - '[GB] CAP-01 static #12'
   - '[KR] CAP-01 static #2'
 - name: Telegram
   type: select
@@ -1341,68 +1341,68 @@ proxy-groups:
   - '[US] FV-01 static #2'
   - '[CA] CAP-01 static'
   - '[US] FV-01 static #3'
-  - '[US] FV-01 static #4'
+  - '[CA] FV-01 static'
   - '[CA] CAP-01 static #2'
   - '[CA] CAP-01 static #3'
-  - '[CA] FV-01 static'
+  - '[US] FV-01 static #4'
   - '[CA] CAP-01 static #4'
   - '[CA] CAP-01 static #5'
+  - '[DE] CAP-01 static'
+  - '[FR] CAP-01 static'
+  - '[FR] CAP-01 static #2'
+  - '[ES] CAP-01 static'
   - '[GB] CAP-01 static'
   - '[GB] CAP-01 static #2'
-  - '[DE] CAP-01 static'
-  - '[DE] CAP-01 static #2'
-  - '[DE] CAP-01 static #3'
-  - '[FR] CAP-01 static'
-  - '[GB] CAP-01 static #3'
   - '[IT] CAP-01 static'
-  - '[FR] CAP-01 static #2'
-  - '[GB] CAP-01 static #4'
   - '[GB] FV-01 static'
-  - '[NL] FV-01 static'
-  - '[ES] CAP-01 static'
-  - '[FR] CAP-01 static #3'
-  - '[GB] CAP-01 static #5'
+  - '[ES] CAP-01 static #2'
+  - '[GB] CAP-01 static #3'
+  - '[DE] CAP-01 static #2'
   - '[FR] FV-01 static'
+  - '[NL] FV-01 static'
   - '[NL] FV-01 static #2'
-  - '[GB] CAP-01 static #6'
-  - '[DE] FV-01 static'
+  - '[GB] CAP-01 static #4'
   - '[FI] CAP-01 static'
+  - '[DE] FV-01 static'
+  - '[NL] CAP-01 static'
+  - '[GB] CAP-01 static #5'
   - '[FI] CAP-01 static #2'
+  - '[GB] CAP-01 static #6'
   - '[CH] FV-01 static'
-  - '[ES] FV-01 static'
+  - '[FR] CAP-01 static #3'
+  - '[ES] CAP-01 static #3'
   - '[GB] CAP-01 static #7'
   - '[GB] CAP-01 static #8'
-  - '[FI] CAP-01 static #3'
-  - '[GB] CAP-01 static #9'
-  - '[ES] CAP-01 static #2'
-  - '[ES] FV-01 static #2'
-  - '[CH] CAP-01 static'
-  - '[CH] CAP-01 static #2'
-  - '[ES] CAP-01 static #3'
-  - '[FR] CAP-01 static #4'
-  - '[ES] CAP-01 static #4'
-  - '[PL] CAP-01 static'
-  - '[FI] CAP-01 static #4'
-  - '[GB] CAP-01 static #10'
-  - '[NL] CAP-01 static'
-  - '[IT] CAP-01 static #2'
-  - '[ES] CAP-01 static #5'
-  - '[GB] CAP-01 static #11'
   - '[NL] CAP-01 static #2'
-  - '[FR] CAP-01 static #5'
+  - '[FI] CAP-01 static #3'
+  - '[PL] CAP-01 static'
+  - '[ES] CAP-01 static #4'
+  - '[CH] CAP-01 static'
+  - '[GB] CAP-01 static #9'
+  - '[FI] CAP-01 static #4'
+  - '[CH] CAP-01 static #2'
+  - '[IT] CAP-01 static #2'
+  - '[DE] CAP-01 static #3'
+  - '[ES] CAP-01 static #5'
   - '[PL] CAP-01 static #2'
+  - '[FR] CAP-01 static #4'
+  - '[ES] FV-01 static'
+  - '[NL] CAP-01 static #3'
+  - '[FR] CAP-01 static #5'
+  - '[ES] FV-01 static #2'
   - '[DE] CAP-01 static #4'
   - '[IN] CAP-01 static'
-  - '[NL] CAP-01 static #3'
+  - '[NL] CAP-01 static #4'
   - '[IN] CAP-01 static #2'
+  - '[GB] CAP-01 static #10'
+  - '[GB] CAP-01 static #11'
   - '[IN] CAP-01 static #3'
   - '[FI] CAP-01 static #5'
   - '[IN] CAP-01 static #4'
-  - '[KR] CAP-01 static'
-  - '[NL] CAP-01 static #4'
-  - '[GB] CAP-01 static #12'
   - '[NL] CAP-01 static #5'
+  - '[KR] CAP-01 static'
   - '[IN] CAP-01 static #5'
+  - '[GB] CAP-01 static #12'
   - '[KR] CAP-01 static #2'
 - name: Apple
   type: select
@@ -1431,68 +1431,68 @@ proxy-groups:
   - '[US] FV-01 static #2'
   - '[CA] CAP-01 static'
   - '[US] FV-01 static #3'
-  - '[US] FV-01 static #4'
+  - '[CA] FV-01 static'
   - '[CA] CAP-01 static #2'
   - '[CA] CAP-01 static #3'
-  - '[CA] FV-01 static'
+  - '[US] FV-01 static #4'
   - '[CA] CAP-01 static #4'
   - '[CA] CAP-01 static #5'
+  - '[DE] CAP-01 static'
+  - '[FR] CAP-01 static'
+  - '[FR] CAP-01 static #2'
+  - '[ES] CAP-01 static'
   - '[GB] CAP-01 static'
   - '[GB] CAP-01 static #2'
-  - '[DE] CAP-01 static'
-  - '[DE] CAP-01 static #2'
-  - '[DE] CAP-01 static #3'
-  - '[FR] CAP-01 static'
-  - '[GB] CAP-01 static #3'
   - '[IT] CAP-01 static'
-  - '[FR] CAP-01 static #2'
-  - '[GB] CAP-01 static #4'
   - '[GB] FV-01 static'
-  - '[NL] FV-01 static'
-  - '[ES] CAP-01 static'
-  - '[FR] CAP-01 static #3'
-  - '[GB] CAP-01 static #5'
+  - '[ES] CAP-01 static #2'
+  - '[GB] CAP-01 static #3'
+  - '[DE] CAP-01 static #2'
   - '[FR] FV-01 static'
+  - '[NL] FV-01 static'
   - '[NL] FV-01 static #2'
-  - '[GB] CAP-01 static #6'
-  - '[DE] FV-01 static'
+  - '[GB] CAP-01 static #4'
   - '[FI] CAP-01 static'
+  - '[DE] FV-01 static'
+  - '[NL] CAP-01 static'
+  - '[GB] CAP-01 static #5'
   - '[FI] CAP-01 static #2'
+  - '[GB] CAP-01 static #6'
   - '[CH] FV-01 static'
-  - '[ES] FV-01 static'
+  - '[FR] CAP-01 static #3'
+  - '[ES] CAP-01 static #3'
   - '[GB] CAP-01 static #7'
   - '[GB] CAP-01 static #8'
-  - '[FI] CAP-01 static #3'
-  - '[GB] CAP-01 static #9'
-  - '[ES] CAP-01 static #2'
-  - '[ES] FV-01 static #2'
-  - '[CH] CAP-01 static'
-  - '[CH] CAP-01 static #2'
-  - '[ES] CAP-01 static #3'
-  - '[FR] CAP-01 static #4'
-  - '[ES] CAP-01 static #4'
-  - '[PL] CAP-01 static'
-  - '[FI] CAP-01 static #4'
-  - '[GB] CAP-01 static #10'
-  - '[NL] CAP-01 static'
-  - '[IT] CAP-01 static #2'
-  - '[ES] CAP-01 static #5'
-  - '[GB] CAP-01 static #11'
   - '[NL] CAP-01 static #2'
-  - '[FR] CAP-01 static #5'
+  - '[FI] CAP-01 static #3'
+  - '[PL] CAP-01 static'
+  - '[ES] CAP-01 static #4'
+  - '[CH] CAP-01 static'
+  - '[GB] CAP-01 static #9'
+  - '[FI] CAP-01 static #4'
+  - '[CH] CAP-01 static #2'
+  - '[IT] CAP-01 static #2'
+  - '[DE] CAP-01 static #3'
+  - '[ES] CAP-01 static #5'
   - '[PL] CAP-01 static #2'
+  - '[FR] CAP-01 static #4'
+  - '[ES] FV-01 static'
+  - '[NL] CAP-01 static #3'
+  - '[FR] CAP-01 static #5'
+  - '[ES] FV-01 static #2'
   - '[DE] CAP-01 static #4'
   - '[IN] CAP-01 static'
-  - '[NL] CAP-01 static #3'
+  - '[NL] CAP-01 static #4'
   - '[IN] CAP-01 static #2'
+  - '[GB] CAP-01 static #10'
+  - '[GB] CAP-01 static #11'
   - '[IN] CAP-01 static #3'
   - '[FI] CAP-01 static #5'
   - '[IN] CAP-01 static #4'
-  - '[KR] CAP-01 static'
-  - '[NL] CAP-01 static #4'
-  - '[GB] CAP-01 static #12'
   - '[NL] CAP-01 static #5'
+  - '[KR] CAP-01 static'
   - '[IN] CAP-01 static #5'
+  - '[GB] CAP-01 static #12'
   - '[KR] CAP-01 static #2'
   - e1
   - e2-JP
