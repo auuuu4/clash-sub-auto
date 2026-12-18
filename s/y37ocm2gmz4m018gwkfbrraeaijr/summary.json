@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18 15:09:19 CST",
+  "generated_at": "2026-12-18 16:09:35 CST",
   "candidates": 70,
   "final": 80,
   "filtered": {},
@@ -10,23 +10,23 @@
   "by_country": {
     "CA": 6,
     "US": 6,
-    "GB": 13,
     "NL": 7,
-    "FR": 6,
     "DE": 6,
+    "GB": 13,
+    "FR": 6,
     "ES": 7,
     "FI": 5,
+    "SG": 1,
     "CH": 3,
     "IT": 2,
-    "SG": 1,
-    "PL": 2,
     "IN": 5,
-    "KR": 1
+    "KR": 1,
+    "PL": 2
   },
   "by_type": {
     "hysteria2": 44,
-    "vless": 13,
-    "ss": 13
+    "ss": 13,
+    "vless": 13
   },
   "expiring": 0,
   "static": 70,
@@ -37,18 +37,18 @@
     "AUTO-STATIC",
     "AUTO-CA",
     "AUTO-US",
-    "AUTO-GB",
     "AUTO-NL",
-    "AUTO-FR",
     "AUTO-DE",
+    "AUTO-GB",
+    "AUTO-FR",
     "AUTO-ES",
     "AUTO-FI",
+    "AUTO-SG",
     "AUTO-CH",
     "AUTO-IT",
-    "AUTO-SG",
-    "AUTO-PL",
     "AUTO-IN",
     "AUTO-KR",
+    "AUTO-PL",
     "AUTO-REV",
     "PROXY",
     "AI",
@@ -63,5 +63,5 @@
   ],
   "token_expiry_min": null,
   "token_expiry_max": null,
-  "next_refresh_due": "2026-12-18 18:09 CST"
+  "next_refresh_due": "2026-12-18 19:09 CST"
 }
