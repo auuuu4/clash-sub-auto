@@ -1,14 +1,14 @@
 ﻿name,source,type,server,port,country,country_code,isp,exit_ip,latency_ms,https_ms,speed_kbps,validity_type,issued_at,expires_at,validity_label,tested_at
-[US] FV-01 static,FastVPN-Astro,ss,108.181.88.2,443,United States,US,Psychz Networks,199.71.214.201,86,122,1186.2,static,,,static,2026-12-23 03:08:20
-[US] FV-01 static #2,FastVPN-Astro,ss,108.181.133.138,443,United States,US,Psychz Networks,108.181.133.97,131,263,784.9,static,,,static,2026-12-23 03:08:20
-[CA] FV-01 static,FastVPN-Astro,ss,134.195.198.163,443,Canada,CA,GLOBALTELEHOST Corp.,134.195.198.212,306,308,741.6,static,,,static,2026-12-23 03:08:20
-[US] FV-01 static #3,FastVPN-Astro,ss,38.99.82.34,443,United States,US,GTHost,38.99.82.140,188,233,680.0,static,,,static,2026-12-23 03:08:20
-[NL] FV-01 static,FastVPN-Astro,ss,108.181.122.170,443,The Netherlands,NL,Psychz Networks,108.181.58.239,296,595,447.7,static,,,static,2026-12-23 03:08:20
-[FR] FV-01 static,FastVPN-Astro,ss,23.162.152.245,443,France,FR,GTHost,23.162.152.32,546,1472,440.9,static,,,static,2026-12-23 03:08:20
-[DE] FV-01 static,FastVPN-Astro,ss,136.176.66.193,443,Germany,DE,GTHost,136.176.66.100,313,458,381.9,static,,,static,2026-12-23 03:08:20
-[CH] FV-01 static,FastVPN-Astro,ss,208.69.78.133,443,Switzerland,CH,GTHost,208.69.78.249,622,488,376.6,static,,,static,2026-12-23 03:08:20
-[ES] FV-01 static,FastVPN-Astro,ss,108.181.121.178,443,Spain,ES,Psychz Networks,108.181.70.65,383,514,337.2,static,,,static,2026-12-23 03:08:20
-[ES] FV-01 static #2,FastVPN-Astro,ss,108.181.121.170,443,Spain,ES,Psychz Networks,108.181.70.23,414,777,322.6,static,,,static,2026-12-23 03:08:20
-[NL] FV-01 static #2,FastVPN-Astro,ss,108.181.124.226,443,The Netherlands,NL,Psychz Networks,108.181.59.57,289,574,309.9,static,,,static,2026-12-23 03:08:20
-[GB] FV-01 static,FastVPN-Astro,ss,66.163.117.245,443,United Kingdom,GB,GTHost,66.163.117.141,272,567,187.7,static,,,static,2026-12-23 03:08:20
-[US] FV-01 static #4,FastVPN-Astro,ss,67.220.73.247,443,United States,US,GTHost,67.220.73.167,163,217,,static,,,static,2026-12-23 03:08:20
+[US] FV-01 static,FastVPN-Astro,ss,108.181.88.2,443,United States,US,Psychz Networks,199.71.214.201,74,139,832.2,static,,,static,2026-12-23 04:10:04
+[US] FV-01 static #2,FastVPN-Astro,ss,38.99.82.34,443,United States,US,GTHost,38.99.82.140,170,558,802.9,static,,,static,2026-12-23 04:10:04
+[CA] FV-01 static,FastVPN-Astro,ss,134.195.198.163,443,Canada,CA,GLOBALTELEHOST Corp.,134.195.198.212,202,381,723.2,static,,,static,2026-12-23 04:10:04
+[US] FV-01 static #3,FastVPN-Astro,ss,67.220.73.247,443,United States,US,GTHost,67.220.73.167,158,329,707.5,static,,,static,2026-12-23 04:10:04
+[US] FV-01 static #4,FastVPN-Astro,ss,108.181.133.138,443,United States,US,Psychz Networks,108.181.133.97,166,307,676.5,static,,,static,2026-12-23 04:10:04
+[FR] FV-01 static,FastVPN-Astro,ss,23.162.152.245,443,France,FR,GTHost,23.162.152.32,538,1462,447.7,static,,,static,2026-12-23 04:10:04
+[NL] FV-01 static,FastVPN-Astro,ss,108.181.122.170,443,The Netherlands,NL,Psychz Networks,108.181.58.239,292,435,415.1,static,,,static,2026-12-23 04:10:04
+[CH] FV-01 static,FastVPN-Astro,ss,208.69.78.133,443,Switzerland,CH,GTHost,208.69.78.249,622,500,412.5,static,,,static,2026-12-23 04:10:04
+[DE] FV-01 static,FastVPN-Astro,ss,136.176.66.193,443,Germany,DE,GTHost,136.176.66.100,318,445,389.8,static,,,static,2026-12-23 04:10:04
+[ES] FV-01 static,FastVPN-Astro,ss,108.181.121.178,443,Spain,ES,Psychz Networks,108.181.70.65,383,515,391.3,static,,,static,2026-12-23 04:10:04
+[ES] FV-01 static #2,FastVPN-Astro,ss,108.181.121.170,443,Spain,ES,Psychz Networks,108.181.70.23,396,531,375.8,static,,,static,2026-12-23 04:10:04
+[GB] FV-01 static,FastVPN-Astro,ss,66.163.117.245,443,United Kingdom,GB,GTHost,66.163.117.141,275,1930,324.0,static,,,static,2026-12-23 04:10:04
+[NL] FV-01 static #2,FastVPN-Astro,ss,108.181.124.226,443,The Netherlands,NL,Psychz Networks,108.181.59.57,290,570,295.0,static,,,static,2026-12-23 04:10:04

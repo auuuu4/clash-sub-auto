@@ -11,10 +11,10 @@ proxies:
   udp: true
 - name: '[US] FV-01 static #2'
   type: ss
-  server: 108.181.133.138
+  server: 38.99.82.34
   port: 443
   cipher: chacha20-ietf-poly1305
-  password: H12pAAJYL
+  password: TyWIy6paiFUX
   udp: true
 - name: '[CA] FV-01 static'
   type: ss
@@ -25,17 +25,17 @@ proxies:
   udp: true
 - name: '[US] FV-01 static #3'
   type: ss
-  server: 38.99.82.34
+  server: 67.220.73.247
   port: 443
   cipher: chacha20-ietf-poly1305
-  password: TyWIy6paiFUX
+  password: DGjtV63aPW3E
   udp: true
-- name: '[NL] FV-01 static'
+- name: '[US] FV-01 static #4'
   type: ss
-  server: 108.181.122.170
+  server: 108.181.133.138
   port: 443
   cipher: chacha20-ietf-poly1305
-  password: CJmTCCx7Ltud
+  password: H12pAAJYL
   udp: true
 - name: '[FR] FV-01 static'
   type: ss
@@ -44,12 +44,12 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: ySGkGhr2sKHV
   udp: true
-- name: '[DE] FV-01 static'
+- name: '[NL] FV-01 static'
   type: ss
-  server: 136.176.66.193
+  server: 108.181.122.170
   port: 443
   cipher: chacha20-ietf-poly1305
-  password: 20d0c39f4d08c6c36d7cfb6a5eb67b15
+  password: CJmTCCx7Ltud
   udp: true
 - name: '[CH] FV-01 static'
   type: ss
@@ -57,6 +57,13 @@ proxies:
   port: 443
   cipher: chacha20-ietf-poly1305
   password: ncIkubmoDGslAA
+  udp: true
+- name: '[DE] FV-01 static'
+  type: ss
+  server: 136.176.66.193
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: 20d0c39f4d08c6c36d7cfb6a5eb67b15
   udp: true
 - name: '[ES] FV-01 static'
   type: ss
@@ -72,13 +79,6 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: qItG8SueYQcP
   udp: true
-- name: '[NL] FV-01 static #2'
-  type: ss
-  server: 108.181.124.226
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: 6daLqV3AjUb3
-  udp: true
 - name: '[GB] FV-01 static'
   type: ss
   server: 66.163.117.245
@@ -86,12 +86,12 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: n87cM0Lv7Y3T
   udp: true
-- name: '[US] FV-01 static #4'
+- name: '[NL] FV-01 static #2'
   type: ss
-  server: 67.220.73.247
+  server: 108.181.124.226
   port: 443
   cipher: chacha20-ietf-poly1305
-  password: DGjtV63aPW3E
+  password: 6daLqV3AjUb3
   udp: true
 - name: e1
   type: http
@@ -201,15 +201,15 @@ proxy-groups:
   - '[US] FV-01 static #2'
   - '[CA] FV-01 static'
   - '[US] FV-01 static #3'
-  - '[NL] FV-01 static'
+  - '[US] FV-01 static #4'
   - '[FR] FV-01 static'
-  - '[DE] FV-01 static'
+  - '[NL] FV-01 static'
   - '[CH] FV-01 static'
+  - '[DE] FV-01 static'
   - '[ES] FV-01 static'
   - '[ES] FV-01 static #2'
-  - '[NL] FV-01 static #2'
   - '[GB] FV-01 static'
-  - '[US] FV-01 static #4'
+  - '[NL] FV-01 static #2'
   - e1
   - e2-JP
   - e2-US
@@ -231,15 +231,15 @@ proxy-groups:
   - '[US] FV-01 static #2'
   - '[CA] FV-01 static'
   - '[US] FV-01 static #3'
-  - '[NL] FV-01 static'
+  - '[US] FV-01 static #4'
   - '[FR] FV-01 static'
-  - '[DE] FV-01 static'
+  - '[NL] FV-01 static'
   - '[CH] FV-01 static'
+  - '[DE] FV-01 static'
   - '[ES] FV-01 static'
   - '[ES] FV-01 static #2'
-  - '[NL] FV-01 static #2'
   - '[GB] FV-01 static'
-  - '[US] FV-01 static #4'
+  - '[NL] FV-01 static #2'
 - name: AUTO-US
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -259,6 +259,14 @@ proxy-groups:
   lazy: false
   proxies:
   - '[CA] FV-01 static'
+- name: AUTO-FR
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: false
+  proxies:
+  - '[FR] FV-01 static'
 - name: AUTO-NL
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -268,22 +276,6 @@ proxy-groups:
   proxies:
   - '[NL] FV-01 static'
   - '[NL] FV-01 static #2'
-- name: AUTO-FR
-  type: url-test
-  url: https://www.gstatic.com/generate_204
-  interval: 300
-  tolerance: 50
-  lazy: false
-  proxies:
-  - '[FR] FV-01 static'
-- name: AUTO-DE
-  type: url-test
-  url: https://www.gstatic.com/generate_204
-  interval: 300
-  tolerance: 50
-  lazy: false
-  proxies:
-  - '[DE] FV-01 static'
 - name: AUTO-CH
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -292,6 +284,14 @@ proxy-groups:
   lazy: false
   proxies:
   - '[CH] FV-01 static'
+- name: AUTO-DE
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: false
+  proxies:
+  - '[DE] FV-01 static'
 - name: AUTO-ES
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -320,15 +320,15 @@ proxy-groups:
   - '[US] FV-01 static #2'
   - '[CA] FV-01 static'
   - '[US] FV-01 static #3'
-  - '[NL] FV-01 static'
+  - '[US] FV-01 static #4'
   - '[FR] FV-01 static'
-  - '[DE] FV-01 static'
+  - '[NL] FV-01 static'
   - '[CH] FV-01 static'
+  - '[DE] FV-01 static'
   - '[ES] FV-01 static'
   - '[ES] FV-01 static #2'
-  - '[NL] FV-01 static #2'
   - '[GB] FV-01 static'
-  - '[US] FV-01 static #4'
+  - '[NL] FV-01 static #2'
 - name: PROXY
   type: select
   proxies:
@@ -337,15 +337,15 @@ proxy-groups:
   - '[US] FV-01 static #2'
   - '[CA] FV-01 static'
   - '[US] FV-01 static #3'
-  - '[NL] FV-01 static'
+  - '[US] FV-01 static #4'
   - '[FR] FV-01 static'
-  - '[DE] FV-01 static'
+  - '[NL] FV-01 static'
   - '[CH] FV-01 static'
+  - '[DE] FV-01 static'
   - '[ES] FV-01 static'
   - '[ES] FV-01 static #2'
-  - '[NL] FV-01 static #2'
   - '[GB] FV-01 static'
-  - '[US] FV-01 static #4'
+  - '[NL] FV-01 static #2'
 - name: AI
   type: select
   proxies:
@@ -354,15 +354,15 @@ proxy-groups:
   - '[US] FV-01 static #2'
   - '[CA] FV-01 static'
   - '[US] FV-01 static #3'
-  - '[NL] FV-01 static'
+  - '[US] FV-01 static #4'
   - '[FR] FV-01 static'
-  - '[DE] FV-01 static'
+  - '[NL] FV-01 static'
   - '[CH] FV-01 static'
+  - '[DE] FV-01 static'
   - '[ES] FV-01 static'
   - '[ES] FV-01 static #2'
-  - '[NL] FV-01 static #2'
   - '[GB] FV-01 static'
-  - '[US] FV-01 static #4'
+  - '[NL] FV-01 static #2'
 - name: Streaming
   type: select
   proxies:
@@ -372,15 +372,15 @@ proxy-groups:
   - '[US] FV-01 static #2'
   - '[CA] FV-01 static'
   - '[US] FV-01 static #3'
-  - '[NL] FV-01 static'
+  - '[US] FV-01 static #4'
   - '[FR] FV-01 static'
-  - '[DE] FV-01 static'
+  - '[NL] FV-01 static'
   - '[CH] FV-01 static'
+  - '[DE] FV-01 static'
   - '[ES] FV-01 static'
   - '[ES] FV-01 static #2'
-  - '[NL] FV-01 static #2'
   - '[GB] FV-01 static'
-  - '[US] FV-01 static #4'
+  - '[NL] FV-01 static #2'
 - name: Telegram
   type: select
   proxies:
@@ -390,15 +390,15 @@ proxy-groups:
   - '[US] FV-01 static #2'
   - '[CA] FV-01 static'
   - '[US] FV-01 static #3'
-  - '[NL] FV-01 static'
+  - '[US] FV-01 static #4'
   - '[FR] FV-01 static'
-  - '[DE] FV-01 static'
+  - '[NL] FV-01 static'
   - '[CH] FV-01 static'
+  - '[DE] FV-01 static'
   - '[ES] FV-01 static'
   - '[ES] FV-01 static #2'
-  - '[NL] FV-01 static #2'
   - '[GB] FV-01 static'
-  - '[US] FV-01 static #4'
+  - '[NL] FV-01 static #2'
 - name: Apple
   type: select
   proxies:
@@ -426,15 +426,15 @@ proxy-groups:
   - '[US] FV-01 static #2'
   - '[CA] FV-01 static'
   - '[US] FV-01 static #3'
-  - '[NL] FV-01 static'
+  - '[US] FV-01 static #4'
   - '[FR] FV-01 static'
-  - '[DE] FV-01 static'
+  - '[NL] FV-01 static'
   - '[CH] FV-01 static'
+  - '[DE] FV-01 static'
   - '[ES] FV-01 static'
   - '[ES] FV-01 static #2'
-  - '[NL] FV-01 static #2'
   - '[GB] FV-01 static'
-  - '[US] FV-01 static #4'
+  - '[NL] FV-01 static #2'
   - e1
   - e2-JP
   - e2-US
