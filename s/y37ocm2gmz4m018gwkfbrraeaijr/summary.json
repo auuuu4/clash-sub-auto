@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26 15:08:30 CST",
+  "generated_at": "2026-12-26 16:07:24 CST",
   "candidates": 59,
   "final": 69,
   "filtered": {},
@@ -14,14 +14,14 @@
     "DE": 5,
     "FR": 5,
     "FI": 4,
-    "NL": 6,
     "KR": 1,
+    "ES": 5,
     "IN": 3,
-    "PL": 2,
+    "NL": 6,
     "CH": 3,
     "IT": 2,
-    "SG": 1,
-    "ES": 5
+    "PL": 2,
+    "SG": 1
   },
   "by_type": {
     "ss": 13,
@@ -41,14 +41,14 @@
     "AUTO-DE",
     "AUTO-FR",
     "AUTO-FI",
-    "AUTO-NL",
     "AUTO-KR",
+    "AUTO-ES",
     "AUTO-IN",
-    "AUTO-PL",
+    "AUTO-NL",
     "AUTO-CH",
     "AUTO-IT",
+    "AUTO-PL",
     "AUTO-SG",
-    "AUTO-ES",
     "AUTO-REV",
     "PROXY",
     "AI",
@@ -63,5 +63,5 @@
   ],
   "token_expiry_min": null,
   "token_expiry_max": null,
-  "next_refresh_due": "2026-12-26 18:08 CST"
+  "next_refresh_due": "2026-12-26 19:07 CST"
 }
